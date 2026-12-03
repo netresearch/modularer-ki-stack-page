@@ -100,7 +100,7 @@ json.dump(output, sys.stdout, ensure_ascii=False)
                 modules = next(item for item in linked_data["@graph"] if item["@type"] == "ItemList")
                 self.assertEqual(modules["numberOfItems"], 10)
                 self.assertEqual({item["item"]["name"] for item in modules["itemListElement"]}, set(build.REPOS))
-            for name in ("site-shell.css", "site-shell.js", "netresearch-symbol-only.svg"):
+            for name in ("site-shell.css", "site-shell.js", "lufox-symbol-only.svg"):
                 self.assertEqual((public / "assets/site-shell" / name).read_bytes(), (root / "shared/site-shell" / name).read_bytes())
 
 

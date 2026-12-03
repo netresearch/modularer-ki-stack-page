@@ -219,7 +219,7 @@ def json_ld(content: dict, canonical: str, manifest_rows: list[dict]) -> str:
 def main() -> None:
     shell_assets = PUBLIC / "assets" / "site-shell"
     shell_assets.mkdir(parents=True, exist_ok=True)
-    for name in ("site-shell.css", "site-shell.js", "netresearch-symbol-only.svg"):
+    for name in ("site-shell.css", "site-shell.js", "lufox-symbol-only.svg"):
         (shell_assets / name).write_bytes((SHELL_SOURCE / name).read_bytes())
     shell_bootstrap = (SHELL_SOURCE / "theme-bootstrap.js").read_text(encoding="utf-8")
     facts_path = os.environ.get("PROJECT_FACTS")

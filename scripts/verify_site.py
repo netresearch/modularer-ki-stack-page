@@ -59,7 +59,7 @@ class BrandLogoParser(HTMLParser):
             path = urlsplit(source).path
         except ValueError:
             return
-        if PurePosixPath(path).parts[-3:] == ("assets", "site-shell", "netresearch-symbol-only.svg"):
+        if PurePosixPath(path).parts[-3:] == ("assets", "site-shell", "lufox-symbol-only.svg"):
             self.count += 1
 
 
@@ -141,7 +141,7 @@ def main() -> int:
                      "assets/stack.js", "assets/og-ki-stack-de.png", "assets/og-ki-stack-en.png"):
         if not (PUBLIC / required).exists():
             errors.append(f"missing public/{required}")
-    for name in ("site-shell.css", "site-shell.js", "netresearch-symbol-only.svg"):
+    for name in ("site-shell.css", "site-shell.js", "lufox-symbol-only.svg"):
         shipped = PUBLIC / "assets/site-shell" / name
         source = ROOT / "shared/site-shell" / name
         if not shipped.is_file() or shipped.read_bytes() != source.read_bytes():
