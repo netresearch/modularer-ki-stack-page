@@ -40,7 +40,7 @@ remain clickable.
 contains the retrieval time and these sources for each of the ten modules:
 
 - Latest GitHub release, read directly from its repository.
-- PHP/TYPO3 constraints and direct Netresearch dependencies from `composer.json`
+- PHP/TYPO3 constraints and direct `netresearch/*` dependencies from `composer.json`
   **at that release tag**, or `main` when no release exists.
 - Maturity from the product's own published manifest, otherwise the portfolio's
   editorial value, otherwise the extension's declared `state` at the same ref.
