@@ -7,13 +7,13 @@ other_href: /modularer-ki-stack-page/
 skip_to_content: Skip to content
 meta:
   title: Modular AI stack for TYPO3 – modules, requirements and data flows
-  description: 'Netresearch AI stack for TYPO3: secrets, controlled HTTP requests, language models, editorial assistance and browser AI. With releases and requirements.'
+  description: 'Lufox AI stack for TYPO3: secrets, controlled HTTP requests, language models, editorial assistance and browser AI. With releases and requirements.'
   og_title: A modular AI stack for TYPO3
   og_description: 'Introduce AI in steps: suitable modules, evidenced requirements, controlled data flows and explicit integration work.'
-  og_image_alt: Netresearch modular AI stack
+  og_image_alt: Lufox modular AI stack
 nav:
   label: Main navigation
-  brand_line1: netresearch
+  brand_line1: lufox
   brand_line2: AI stack
   menu: Menu
   theme: Dark mode
@@ -27,7 +27,7 @@ nav:
     - {href: '#dokumentation', label: Documentation}
     - {href: '#faq', label: FAQ}
 hero:
-  eyebrow: Open source · TYPO3 · Netresearch
+  eyebrow: Open source · TYPO3 · Lufox
   title: Introduce AI in TYPO3. Keep control of models, costs and access.
   lead: 'Connect language models centrally, support your editors and add the functions you need. Ten open-source components can be combined to suit your use case. The independent browser assistant answers questions about the current page.'
   cta_business: Plan the introduction together
@@ -43,7 +43,7 @@ hero:
       text: 'From stable tools to alpha: status, release and evidence are listed in the comparison.'
   example:
     title: Translation in practice
-    text: For the City of Chemnitz website, Netresearch integrated the TYPO3 extension autotranslate with DeepL. Changes to the German source text are automatically translated into English and Czech.
+    text: For the City of Chemnitz website, Lufox integrated the TYPO3 extension autotranslate with DeepL. Changes to the German source text are automatically translated into English and Czech.
     label: See how Chemnitz translates its website
     href: https://www.netresearch.de/en/typo3-agency/typo3-cms/automated-translation-of-typo3-websites/
 stack:
@@ -135,7 +135,7 @@ maturity:
   scroll: On narrow screens, scroll sideways within this table region.
   source: Source
   requirements: Requirements
-  dependencies: Direct Netresearch dependencies
+  dependencies: Direct Lufox dependencies
   none: None
   no_release: No GitHub release
   main_requirements: 'Requirements: main branch, not a published release'
@@ -197,7 +197,7 @@ faq:
   heading: Frequently asked questions
   items:
     - q: Do I need all ten modules?
-      a: 'No. nr-llm requires nr-vault. The backend agent and content tools are additional, individually selectable consumers of nr-llm. Passkeys and HTTP Guard are separate choices; nr-passkeys-fe requires nr-passkeys-be. HTTP Guard requires neither Vault nor passkeys. nr-browser-ai works independently. The table lists direct Netresearch dependencies and version requirements.'
+      a: 'No. nr-llm requires nr-vault. The backend agent and content tools are additional, individually selectable consumers of nr-llm. Passkeys and HTTP Guard are separate choices; nr-passkeys-fe requires nr-passkeys-be. HTTP Guard requires neither Vault nor passkeys. nr-browser-ai works independently. The table lists direct Lufox dependencies and version requirements.'
     - q: Does HTTP Guard automatically protect all outbound connections?
       a: 'No. After activation, nr-http-guard covers the registered TYPO3 RequestFactory path and clients created by its guard factories. Configured policies, exceptions and enforce, observe or disabled modes still apply. Vault needs the optional adapter integration; independent SDK/Guzzle clients, early bootstrap requests and direct cURL/socket calls need their own integration. The published version is alpha for evaluation.'
     - q: Where are API keys stored?
@@ -217,12 +217,12 @@ cta:
   issue_note: Found an error?
   issue_label: Open an issue in the page repository
 footer:
-  tagline: Netresearch DTT GmbH · Modular AI stack
+  tagline: Lufox Digital GmbH · Modular AI stack
   nav_label: Footer navigation
   reviewed: Content reviewed
   links:
-    - {href: 'https://www.netresearch.de/', label: netresearch.de}
+    - {href: 'https://www.lufox.de/', label: lufox.de}
     - {href: 'https://netresearch.github.io/', label: Open source portfolio}
-    - {href: 'https://www.netresearch.de/en/imprint/', label: Imprint}
-    - {href: 'https://www.netresearch.de/en/privacy-policy/', label: Privacy}
+    - {href: 'https://www.lufox.de/en/imprint/', label: Imprint}
+    - {href: 'https://www.lufox.de/en/data-protection/', label: Privacy}
     - {href: 'https://github.com/netresearch/modularer-ki-stack-page', label: Source}

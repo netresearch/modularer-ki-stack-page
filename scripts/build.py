@@ -56,7 +56,7 @@ PATHS = {"de": "", "en": "en/"}
 
 LAST_VERIFIED = "2026-10-25"
 
-CONTACT_BASE = {"de": "https://www.netresearch.de/kontakt/", "en": "https://www.netresearch.de/en/contact/"}
+CONTACT_BASE = {"de": "https://www.lufox.de/kontakt/", "en": "https://www.lufox.de/en/contact/"}
 
 REPOS = {
     "nr-vault": "https://github.com/netresearch/t3x-nr-vault",
@@ -168,8 +168,8 @@ def json_ld(content: dict, canonical: str, manifest_rows: list[dict]) -> str:
     organisation = {
         "@type": "Organization",
         "@id": f"{SITE_URL}#organization",
-        "name": "Netresearch DTT GmbH",
-        "url": "https://www.netresearch.de/",
+        "name": "Lufox Digital GmbH",
+        "url": "https://www.lufox.de/",
     }
     page = {
         "@type": "WebPage",

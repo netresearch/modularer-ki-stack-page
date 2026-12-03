@@ -1,6 +1,6 @@
 # Modular AI stack for TYPO3
 
-Business and technical entry point for the Netresearch AI modules, published at
+Business and technical entry point for the Lufox AI modules, published at
 <https://netresearch.github.io/modularer-ki-stack-page/>. German is at `/`,
 English at `/en/`. `content/` holds copy, `templates/` holds markup and
 `public/assets/` holds local fonts, styling, scripts and previews.
@@ -40,7 +40,7 @@ remain clickable.
 contains the retrieval time and these sources for each of the ten modules:
 
 - Latest GitHub release, read directly from its repository.
-- PHP/TYPO3 constraints and direct Netresearch dependencies from `composer.json`
+- PHP/TYPO3 constraints and direct `netresearch/*` dependencies from `composer.json`
   **at that release tag**, or `main` when no release exists.
 - Maturity from the product's own published manifest, otherwise the portfolio's
   editorial value, otherwise the extension's declared `state` at the same ref.
@@ -86,12 +86,12 @@ socket calls and early bootstrap calls require separate integration. See the
 The shared colour preference uses `nr-theme`, with migration
 from the earlier `nr-color-theme` key.
 
-Follow the standalone-page profile of Netresearch branding skill **3.1.0**:
-canonical unchanged symbol, local Raleway/Open Sans, `--nr-*` tokens, anthracite
-company footer, 14px minimum text and light/dark schemes. The normal-text colour
-pairs use the skill's AAA variants; the bright primary/accent hues are reserved
-for non-text marks. There is one hero surface, without hover translations or
-coloured card-edge stripes.
+Follow the small-page profile of the Lufox branding skill: local Manrope and
+IBM Plex Sans, the Lufox colour tokens behind the `--nr-*` names, an anthracite
+company footer, 14px minimum text and light/dark schemes. Text is ink on every
+surface so that the 7:1 enhanced-contrast check holds; brand blue `#2563EB` is
+reserved for focus rings and small graphic marks. There is one hero surface,
+without gradients, drop shadows, hover translations or coloured card-edge stripes.
 
 The menu, colour preference and task details are progressive enhancements. With
 JavaScript disabled, the native navigation disclosure remains usable and all
@@ -106,13 +106,13 @@ After changing a title or preview description:
 CHROME_PATH=/path/to/chrome uv run scripts/render_og.py
 ```
 
-The renderer embeds the same local brand fonts and canonical symbol, then writes
+The renderer embeds the same local brand fonts and the Lufox horizontal logo, then writes
 both 1200×630 previews. Browser rendering avoids an SVG rasterizer silently using
 system fallback fonts. The PNGs are committed and served from this site.
 
 ## Shared navigation
 
-`shared/site-shell/` vendors the common Netresearch header source. The build uses
+`shared/site-shell/` vendors the common Lufox header source. The build uses
 its Python renderer and publishes byte-identical CSS, JavaScript and the original
 symbol under `assets/site-shell/`. That public directory is generated during
 every build and excluded from Git; `shared/site-shell/` is the maintained source.
