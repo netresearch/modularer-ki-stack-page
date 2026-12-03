@@ -7,13 +7,13 @@ other_href: /modularer-ki-stack-page/en/
 skip_to_content: Zum Inhalt springen
 meta:
   title: Modularer KI-Stack für TYPO3 – Module, Voraussetzungen und Datenflüsse
-  description: 'Netresearch KI-Stack für TYPO3: Secrets, kontrollierte HTTP-Zugriffe, Sprachmodelle, redaktionelle Assistenz und Browser-KI. Mit Releases und Voraussetzungen.'
+  description: 'Lufox KI-Stack für TYPO3: Secrets, kontrollierte HTTP-Zugriffe, Sprachmodelle, redaktionelle Assistenz und Browser-KI. Mit Releases und Voraussetzungen.'
   og_title: Ein modularer KI-Stack für TYPO3
   og_description: 'KI schrittweise einführen: passende Module, belegte Voraussetzungen, kontrollierte Datenflüsse und offene Integrationsaufgaben.'
-  og_image_alt: Modularer KI-Stack von Netresearch
+  og_image_alt: Modularer KI-Stack von Lufox
 nav:
   label: Hauptnavigation
-  brand_line1: netresearch
+  brand_line1: lufox
   brand_line2: KI-Stack
   menu: Menü
   theme: Dunkelmodus
@@ -27,7 +27,7 @@ nav:
     - {href: '#dokumentation', label: Dokumentation}
     - {href: '#faq', label: FAQ}
 hero:
-  eyebrow: Open Source · TYPO3 · Netresearch
+  eyebrow: Open Source · TYPO3 · Lufox
   title: KI in TYPO3 einführen. Mit Kontrolle über Modelle, Kosten und Zugriffe.
   lead: 'Verbinden Sie Sprachmodelle zentral, unterstützen Sie Ihre Redaktion und ergänzen Sie nur die Funktionen, die Sie brauchen. Zehn quelloffene Bausteine lassen sich passend zu Ihrem Anwendungsfall kombinieren. Die eigenständige Browser-KI beantwortet Fragen zur aufgerufenen Seite.'
   cta_business: Einführung gemeinsam planen
@@ -43,7 +43,7 @@ hero:
       text: 'Von stabilen Werkzeugen bis Alpha: Status, Release und Quellbeleg stehen im Vergleich.'
   example:
     title: Übersetzung im Einsatz
-    text: Für das Stadtportal Chemnitz hat Netresearch die TYPO3-Erweiterung autotranslate mit DeepL angebunden. Änderungen am deutschen Ausgangstext werden automatisch ins Englische und Tschechische übertragen.
+    text: Für das Stadtportal Chemnitz hat Lufox die TYPO3-Erweiterung autotranslate mit DeepL angebunden. Änderungen am deutschen Ausgangstext werden automatisch ins Englische und Tschechische übertragen.
     label: Übersetzungsprojekt der Stadt Chemnitz ansehen
     href: https://www.netresearch.de/typo3-cms/automatisierte-uebersetzung-von-typo3-webseiten/
 stack:
@@ -135,7 +135,7 @@ maturity:
   scroll: Die Tabelle lässt sich bei schmalem Bildschirm innerhalb dieses Bereichs seitlich scrollen.
   source: Quelle
   requirements: Voraussetzungen
-  dependencies: Direkte Netresearch-Abhängigkeiten
+  dependencies: Direkte Lufox-Abhängigkeiten
   none: Keine
   no_release: Kein GitHub-Release
   main_requirements: 'Voraussetzungen: Hauptzweig, nicht veröffentlichter Release'
@@ -197,7 +197,7 @@ faq:
   heading: Häufige Fragen
   items:
     - q: Muss ich alle zehn Module installieren?
-      a: 'Nein. nr-llm benötigt nr-vault. Backend-Agent und Content-Werkzeuge sind zusätzliche, einzeln wählbare Verbraucher von nr-llm. Passkeys und HTTP Guard sind gesonderte Entscheidungen; nr-passkeys-fe benötigt nr-passkeys-be. HTTP Guard benötigt weder Vault noch Passkeys. nr-browser-ai arbeitet unabhängig. Die Tabelle zeigt direkte Netresearch-Abhängigkeiten und Versionsvoraussetzungen.'
+      a: 'Nein. nr-llm benötigt nr-vault. Backend-Agent und Content-Werkzeuge sind zusätzliche, einzeln wählbare Verbraucher von nr-llm. Passkeys und HTTP Guard sind gesonderte Entscheidungen; nr-passkeys-fe benötigt nr-passkeys-be. HTTP Guard benötigt weder Vault noch Passkeys. nr-browser-ai arbeitet unabhängig. Die Tabelle zeigt direkte Lufox-Abhängigkeiten und Versionsvoraussetzungen.'
     - q: Schützt HTTP Guard automatisch alle ausgehenden Verbindungen?
       a: 'Nein. Nach Aktivierung erfasst nr-http-guard den registrierten TYPO3-RequestFactory-Pfad und Clients aus seinen Guard-Factories. Konfigurierte Richtlinien, Ausnahmen sowie Enforce-, Observe- oder Disabled-Modus bleiben maßgeblich. Vault wird erst durch die optionale Adapterintegration angebunden; unabhängige SDK-/Guzzle-Clients, frühe Bootstrap-Aufrufe und direkte cURL-/Socket-Aufrufe brauchen eigene Integration. Die veröffentlichte Version ist Alpha zur Evaluierung.'
     - q: Wo liegen API-Schlüssel?
@@ -217,12 +217,12 @@ cta:
   issue_note: Einen Fehler gefunden?
   issue_label: Issue im Seiten-Repository anlegen
 footer:
-  tagline: Netresearch DTT GmbH · Modularer KI-Stack
+  tagline: Lufox Digital GmbH · Modularer KI-Stack
   nav_label: Fußzeilen-Navigation
   reviewed: Inhalte geprüft
   links:
-    - {href: 'https://www.netresearch.de/', label: netresearch.de}
+    - {href: 'https://www.lufox.de/', label: lufox.de}
     - {href: 'https://netresearch.github.io/de/', label: Open-Source-Portfolio}
-    - {href: 'https://www.netresearch.de/impressum/', label: Impressum}
-    - {href: 'https://www.netresearch.de/datenschutz/', label: Datenschutz}
+    - {href: 'https://www.lufox.de/impressum/', label: Impressum}
+    - {href: 'https://www.lufox.de/datenschutz/', label: Datenschutz}
     - {href: 'https://github.com/netresearch/modularer-ki-stack-page', label: Quellcode}

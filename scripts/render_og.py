@@ -29,17 +29,17 @@ def data_url(path: Path, mime: str) -> str:
 
 
 def card(content: dict) -> str:
-    heading_font = data_url(ASSETS / "fonts/raleway-latin-800-normal.woff2", "font/woff2")
-    body_font = data_url(ASSETS / "fonts/open-sans-latin-400-normal.woff2", "font/woff2")
-    logo = data_url(ASSETS / "netresearch-symbol-only.svg", "image/svg+xml")
+    heading_font = data_url(ASSETS / "fonts/manrope-latin-800-normal.woff2", "font/woff2")
+    body_font = data_url(ASSETS / "fonts/ibm-plex-sans-latin-400-normal.woff2", "font/woff2")
+    logo = data_url(ASSETS / "lufox_horizontal_schwarz-blau.svg", "image/svg+xml")
     return f"""<!doctype html><html lang="{content['lang']}"><meta charset="utf-8"><style>
-@font-face{{font-family:Raleway;src:url('{heading_font}');font-weight:800}}
-@font-face{{font-family:'Open Sans';src:url('{body_font}');font-weight:400}}
-*{{box-sizing:border-box}}body{{margin:0;width:1200px;height:630px;background:linear-gradient(125deg,#15585E,#0A5057 55%,#06363B);color:white;font:26px/1.45 'Open Sans';position:relative}}
-header{{height:108px;background:white;color:#4D4F57;display:flex;align-items:center;gap:20px;padding:16px 60px;font:800 28px Raleway}}
-header img{{width:64px;height:64px}}main{{padding:42px 64px}}.eyebrow{{font-size:20px;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:12px}}.eyebrow::before{{content:'';width:10px;height:10px;border-radius:50%;background:#FF4D00}}
-h1{{font:800 64px/1.1 Raleway;margin:20px 0;max-width:1000px}}p{{margin:0;max-width:1050px}}footer{{position:absolute;bottom:0;left:0;width:100%;height:58px;background:#25272D;display:flex;align-items:center;justify-content:space-between;padding:0 64px;font-size:18px}}
-</style><header><img src="{logo}" alt="Netresearch">netresearch</header><main><div class="eyebrow">Open Source · TYPO3</div><h1>{html.escape(content['meta']['og_title'])}</h1><p>{html.escape(content['meta']['og_description'])}</p></main><footer><span>Netresearch DTT GmbH</span><span>netresearch.github.io</span></footer></html>"""
+@font-face{{font-family:Manrope;src:url('{heading_font}');font-weight:800}}
+@font-face{{font-family:'IBM Plex Sans';src:url('{body_font}');font-weight:400}}
+*{{box-sizing:border-box}}body{{margin:0;width:1200px;height:630px;background:#F5F3EE;color:#15171C;font:26px/1.45 'IBM Plex Sans';position:relative}}
+header{{height:108px;background:#FFFFFF;display:flex;align-items:center;padding:16px 64px;border-bottom:1px solid #15171C1F}}
+header img{{height:44px;width:auto}}main{{padding:42px 64px}}.eyebrow{{font:800 22px Manrope;display:flex;align-items:center;gap:12px}}.eyebrow::before{{content:'';width:10px;height:10px;border-radius:50%;background:#2563EB}}
+h1{{font:800 64px/1.1 Manrope;letter-spacing:-.03em;margin:20px 0;max-width:1000px}}p{{margin:0;max-width:1050px;color:#3D4048}}footer{{position:absolute;bottom:0;left:0;width:100%;height:58px;background:#15171C;color:#F5F3EE;display:flex;align-items:center;justify-content:space-between;padding:0 64px;font-size:18px}}
+</style><header><img src="{logo}" alt="Lufox"></header><main><div class="eyebrow">Open Source · TYPO3</div><h1>{html.escape(content['meta']['og_title'])}</h1><p>{html.escape(content['meta']['og_description'])}</p></main><footer><span>Lufox Digital GmbH</span><span>netresearch.github.io</span></footer></html>"""
 
 
 async def main() -> None:

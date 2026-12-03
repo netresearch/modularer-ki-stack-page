@@ -35,7 +35,7 @@ output = []
 for lang in ('de', 'en'):
     output.append(render_header({'lang': lang, 'assetBase': '/assets/site-shell',
         'languageUrls': {'de': '/de/', 'en': '/'}, 'active': 'stack',
-        'contactHref': 'https://www.netresearch.de/kontakt/'}))
+        'contactHref': 'https://www.lufox.de/kontakt/'}))
     output.append(render_page_navigation({'lang': lang, 'title': 'AI stack',
         'links': [{'href': '#main', 'label': 'Start'}]}))
 json.dump(output, sys.stdout, ensure_ascii=False)
