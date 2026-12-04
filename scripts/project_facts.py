@@ -56,8 +56,19 @@ def fetch(url: str, *, optional_release: bool = False):
     return json.loads(text) if parsed.path.endswith(".json") or is_github_api else text
 
 
+# The GitHub organisation netresearch was renamed lufox-digital; manifests
+# published before the rename still name the old owner.
+OLD_OWNER = "https://github.com/" + "netresearch/"
+NEW_OWNER = "https://github.com/lufox-digital/"
+
+
+def canonical_repository(url: str) -> str:
+    url = url.rstrip("/")
+    return NEW_OWNER + url[len(OLD_OWNER):] if url.startswith(OLD_OWNER) else url
+
+
 def validate_source(manifest: dict, repository: str) -> None:
-    if manifest and manifest.get("repository", "").rstrip("/") != repository:
+    if manifest and canonical_repository(manifest.get("repository", "")) != canonical_repository(repository):
         raise ValueError(f"Product manifest does not identify {repository}")
 
 
