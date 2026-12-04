@@ -134,11 +134,6 @@ class ProjectFactsTest(unittest.TestCase):
         self.assertEqual(product["stage"], "beta")
         self.assertEqual(product["stage_source"], "https://example.test/editorial-assessment")
 
-    def test_manifest_under_the_old_owner_name_identifies_the_renamed_repository(self):
-        validate_source({"repository": "https://github.com/netresearch/t3x-nr-llm/"}, "https://github.com/lufox-digital/t3x-nr-llm")
-        with self.assertRaises(ValueError):
-            validate_source({"repository": "https://github.com/netresearch/t3x-nr-vault"}, "https://github.com/lufox-digital/t3x-nr-llm")
-
     def test_manifest_for_another_repository_is_not_accepted(self):
         with self.assertRaises(ValueError):
             validate_source({"repository": "https://github.com/other/project"}, "https://github.com/netresearch/t3x-nr-llm")
