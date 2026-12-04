@@ -1,6 +1,6 @@
 # KI in TYPO3 – MTUG, 9. November 2026
 
-[Veranstaltungsfassung](https://netresearch.github.io/modularer-ki-stack-page/vortraege/mtug-2026-11-09/)
+[Veranstaltungsfassung](https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/mtug-2026-11-09/)
 
 Die korrigierte Abkürzung lautet **MTUG**. Bereits geteilte Links mit der alten
 Schreibweise `tmuc-2026-11-09` bleiben einschließlich Folienpositionen und

@@ -448,10 +448,10 @@ try {
     ['https://docs.typo3.org/p/nitsan/ns-t3af/main/en-us/Index.html', 'Doku'],
     [url + 'pruefbeispiel/index.html', 'Beispiel'],
     ['https://www.netresearch.de/blog/ki-kennzeichnung-auf-websites-was-jetzt-wirklich-gekennzeichnet-werden-muss/', 'Artikel'],
-    ['https://netresearch.github.io/modularer-ki-stack-page/', 'Projekt'],
+    ['https://lufox-digital.github.io/modularer-ki-stack-page/', 'Projekt'],
     ['https://www.louis.info/leistungen/technologien/typo3-extensions/', 'Web'],
   ]) assert.equal(destinationKinds.get(href), kind, `Wrong destination label for ${href}`);
-  assert([...destinationKinds].some(([href, kind]) => /^https:\/\/netresearch\.github\.io\/modularer-ki-stack-page\/vortraege\/(?:vorlage|mtug-2026-11-09)\/$/.test(href) && kind === 'Vortrag'), 'A presentation link must be labeled as Vortrag');
+  assert([...destinationKinds].some(([href, kind]) => /^https:\/\/lufox-digital\.github\.io\/modularer-ki-stack-page\/vortraege\/(?:vorlage|mtug-2026-11-09)\/$/.test(href) && kind === 'Vortrag'), 'A presentation link must be labeled as Vortrag');
 
   // Reach the proof through its actual main-slide control. A direct page.goto
   // would not notice an appendix link intercepting clicks on this button.

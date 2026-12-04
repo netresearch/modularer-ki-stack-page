@@ -44,9 +44,9 @@ sys.path.insert(0, str(SHELL_SOURCE))
 from site_shell import render_header, render_page_navigation
 
 PUBLIC = ROOT / "public"
-SITE_URL = "https://netresearch.github.io/modularer-ki-stack-page/"
+SITE_URL = "https://lufox-digital.github.io/modularer-ki-stack-page/"
 MANIFEST_URL = os.environ.get(
-    "PROJECTS_MANIFEST", "https://netresearch.github.io/projects.json"
+    "PROJECTS_MANIFEST", "https://lufox-digital.github.io/projects.json"
 )
 
 LANGS = ("de", "en")
@@ -120,7 +120,7 @@ def maturity_rows(content: dict, manifest: dict[str, dict], lang: str) -> list[d
             locale_path = ""
             if row["id"] == "nr-llm" or lang == "de":
                 locale_path = f"{lang}/"
-            page = f"https://netresearch.github.io/t3x-{row['id']}/{locale_path}"
+            page = f"https://lufox-digital.github.io/t3x-{row['id']}/{locale_path}"
         rows.append({
             **product,
             **row,
@@ -178,7 +178,7 @@ def json_ld(content: dict, canonical: str, manifest_rows: list[dict]) -> str:
         "name": content["meta"]["title"],
         "description": content["meta"]["description"],
         "inLanguage": content["html_lang"],
-        "isPartOf": {"@type": "WebSite", "@id": "https://netresearch.github.io/#website", "url": "https://netresearch.github.io/"},
+        "isPartOf": {"@type": "WebSite", "@id": "https://lufox-digital.github.io/#website", "url": "https://lufox-digital.github.io/"},
         "publisher": {"@id": f"{SITE_URL}#organization"},
     }
     # Only the modules the page actually renders with a status, and only the

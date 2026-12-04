@@ -18,7 +18,7 @@ nav:
   menu: Menu
   theme: Dark mode
   portfolio: Open source portfolio
-  portfolio_href: https://netresearch.github.io/
+  portfolio_href: https://lufox-digital.github.io/
   items:
     - {href: '#stack', label: Tasks}
     - {href: '#reifegrad', label: Modules}
@@ -126,7 +126,7 @@ stack:
     title: Browser AI is an independent path
     text: 'nr-browser-ai answers questions about the current page directly on suitable devices running Chrome. It requires neither nr-llm, vault nor passkeys and has no central usage logs or budgets. An initial model download is needed; other visitors see the configured fallback.'
     label: Explore browser AI and its limits
-    href: https://netresearch.github.io/t3x-nr-browser-ai/
+    href: https://lufox-digital.github.io/t3x-nr-browser-ai/
 maturity:
   heading: Compare all ten modules
   lead: 'GitHub release and Composer requirements are read from the same release tag where one exists. Maturity comes from the product manifest, portfolio or extension declaration. Each value links to its source.'
@@ -183,7 +183,7 @@ docs:
   portfolio: Explore the open source portfolio
   adr: nr-llm architecture decisions (EN)
   impact: Open source usage data
-  impact_href: https://netresearch.github.io/maint/
+  impact_href: https://lufox-digital.github.io/maint/
   tugle: "Talk: AI in TYPO3 · TUGLE, 3 November 2026 (German)"
   mtug: Slides from the Munich TYPO3 meetup on 9 November 2026 (German)
 evidence:
@@ -222,7 +222,7 @@ footer:
   reviewed: Content reviewed
   links:
     - {href: 'https://www.lufox.de/', label: lufox.de}
-    - {href: 'https://netresearch.github.io/', label: Open source portfolio}
+    - {href: 'https://lufox-digital.github.io/', label: Open source portfolio}
     - {href: 'https://www.lufox.de/en/imprint/', label: Imprint}
     - {href: 'https://www.lufox.de/en/data-protection/', label: Privacy}
     - {href: 'https://github.com/netresearch/modularer-ki-stack-page', label: Source}

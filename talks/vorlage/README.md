@@ -1,6 +1,6 @@
 # KI in TYPO3 – neutrale Vorlage
 
-[Aktuelle Fassung](https://netresearch.github.io/modularer-ki-stack-page/vortraege/vorlage/)
+[Aktuelle Fassung](https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/vorlage/)
 
 Dies ist die fortlaufend verbesserte, veranstaltungsneutrale Hauptfassung.
 Inhalte und Gestaltung werden in `source/` bearbeitet. Der erste Stand übernimmt
