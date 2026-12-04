@@ -110,7 +110,7 @@
   <div class="container"><div class="section-header"><h2 id="faq-heading">{{ c.faq.heading }}</h2></div><div class="faq-grid">{% for item in c.faq['items'] %}<article class="faq-item"><h3>{{ item.q }}</h3><p>{{ item.a }}</p></article>{% endfor %}</div></div>
 </section>
 <section class="contact-band" id="kontakt" aria-labelledby="cta-heading">
-  <div class="container contact-inner"><div><h2 id="cta-heading">{{ c.cta.heading }}</h2><p>{{ c.cta.lead }}</p><p>{{ c.cta.issue_note }} <a href="https://github.com/netresearch/modularer-ki-stack-page/issues/new">{{ c.cta.issue_label }}</a></p></div><div class="contact-actions"><a class="btn btn-primary" href="{{ contact.band }}" data-cta="business" data-cta-position="band">{{ c.cta.business }}</a><a class="btn btn-outline" href="{{ c.cta.technical_href }}">{{ c.cta.technical }}</a></div></div>
+  <div class="container contact-inner"><div><h2 id="cta-heading">{{ c.cta.heading }}</h2><p>{{ c.cta.lead }}</p><p>{{ c.cta.issue_note }} <a href="https://github.com/lufox-digital/modularer-ki-stack-page/issues/new">{{ c.cta.issue_label }}</a></p></div><div class="contact-actions"><a class="btn btn-primary" href="{{ contact.band }}" data-cta="business" data-cta-position="band">{{ c.cta.business }}</a><a class="btn btn-outline" href="{{ c.cta.technical_href }}">{{ c.cta.technical }}</a></div></div>
 </section>
 {% endblock %}
 {% block scripts %}<script type="application/json" id="layer-data">{{ layer_data | safe }}</script><script src="{{ base }}assets/site-shell/site-shell.js" defer></script><script src="{{ base }}assets/stack.js" defer></script>{% endblock %}

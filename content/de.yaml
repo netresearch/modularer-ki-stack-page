@@ -225,4 +225,4 @@ footer:
     - {href: 'https://lufox-digital.github.io/de/', label: Open-Source-Portfolio}
     - {href: 'https://www.lufox.de/impressum/', label: Impressum}
     - {href: 'https://www.lufox.de/datenschutz/', label: Datenschutz}
-    - {href: 'https://github.com/netresearch/modularer-ki-stack-page', label: Quellcode}
+    - {href: 'https://github.com/lufox-digital/modularer-ki-stack-page', label: Quellcode}

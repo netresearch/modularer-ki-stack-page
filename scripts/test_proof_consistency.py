@@ -12,7 +12,9 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 EDITIONS = ('vorlage', 'mtug-2026-11-09')
-UPSTREAM = 'https://github.com/netresearch/t3x-nr-llm'
+UPSTREAM = 'https://github.com/lufox-digital/t3x-nr-llm'
+# The recorded run (ZIP, JSON) predates the organisation rename and keeps its URLs.
+RECORDED_UPSTREAM = 'https://github.com/netresearch/t3x-nr-llm'
 ORIGINALS = {
     'Classes/Service/Schema/StrictSchemaSubset.php',
     'Classes/Service/Schema/JsonSchemaValidator.php',
@@ -77,7 +79,7 @@ def verify_proof(source):
             require(sha256(content).hexdigest() == entry['sha256'], f'Source SHA-256 differs: {path}')
             git_blob = sha1(f'blob {len(content)}\0'.encode() + content, usedforsecurity=False).hexdigest()
             require(git_blob == entry['gitBlob'], f'Source Git blob differs: {path}')
-            require(entry['url'] == f'{UPSTREAM}/blob/{commit}/{path}', f'Source URL differs: {path}')
+            require(entry['url'] == f'{RECORDED_UPSTREAM}/blob/{commit}/{path}', f'Source URL differs: {path}')
         recorded = archive.read('quality-proof-run.txt').decode('utf-8')
         require('Exit code: 0\n' in recorded, 'Recorded proof run did not succeed')
         marker = 'STDOUT (unmodified):\n'

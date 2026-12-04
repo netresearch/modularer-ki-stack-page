@@ -135,7 +135,7 @@ def prepare(root=ROOT):
     shutil.copytree(master, target, dirs_exist_ok=True, ignore=shutil.ignore_patterns('node_modules', '.slidev', '*.pdf'))
     slides = slides.replace(old, 'MTUG · TYPO3 User Group München · 9. November 2026.')
     slides = slides.replace('Anwendungen · Fragen · gemeinsame Grundlagen</div>', 'MTUG · 9. November 2026</div>', 1)
-    slides = slides.replace('Sebastian Mendel · Netresearch</div>', 'Sebastian Mendel · Netresearch<br>9. November 2026</div>', 1)
+    slides = slides.replace('Sebastian Mendel · Lufox</div>', 'Sebastian Mendel · Lufox<br>9. November 2026</div>', 1)
     slides = slides.replace('download: ./KI-in-TYPO3.pdf', 'download: ./MTUG-KI-in-TYPO3.pdf')
     slides = slides.replace('exportFilename: KI-in-TYPO3', 'exportFilename: MTUG-KI-in-TYPO3')
     slides = slides.replace('print-href="https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/vorlage/',

@@ -25,7 +25,7 @@
       const url = new URL(value);
       if (url.protocol !== 'https:' || url.hostname !== 'github.com' ||
           url.username || url.password || url.port || url.search || url.hash ||
-          !/^\/netresearch\/[A-Za-z0-9_.-]+\/?$/.test(url.pathname)) return null;
+          !/^\/lufox-digital\/[A-Za-z0-9_.-]+\/?$/.test(url.pathname)) return null;
       return url.href;
     } catch {
       return null;

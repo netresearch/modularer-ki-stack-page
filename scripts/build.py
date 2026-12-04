@@ -59,16 +59,16 @@ LAST_VERIFIED = "2026-10-25"
 CONTACT_BASE = {"de": "https://www.lufox.de/kontakt/", "en": "https://www.lufox.de/en/contact/"}
 
 REPOS = {
-    "nr-vault": "https://github.com/netresearch/t3x-nr-vault",
-    "nr-http-guard": "https://github.com/netresearch/typo3_http_guard",
-    "nr-passkeys-be": "https://github.com/netresearch/t3x-nr-passkeys-be",
-    "nr-passkeys-fe": "https://github.com/netresearch/t3x-nr-passkeys-fe",
-    "nr-llm": "https://github.com/netresearch/t3x-nr-llm",
-    "nr-mcp-agent": "https://github.com/netresearch/t3x-nr-mcp-agent",
-    "nr-browser-ai": "https://github.com/netresearch/t3x-nr-browser-ai",
-    "nr-repurpose": "https://github.com/netresearch/t3x-nr-repurpose",
-    "cowriter": "https://github.com/netresearch/t3x-cowriter",
-    "nr-landingpage": "https://github.com/netresearch/nr-landingpage",
+    "nr-vault": "https://github.com/lufox-digital/t3x-nr-vault",
+    "nr-http-guard": "https://github.com/lufox-digital/typo3_http_guard",
+    "nr-passkeys-be": "https://github.com/lufox-digital/t3x-nr-passkeys-be",
+    "nr-passkeys-fe": "https://github.com/lufox-digital/t3x-nr-passkeys-fe",
+    "nr-llm": "https://github.com/lufox-digital/t3x-nr-llm",
+    "nr-mcp-agent": "https://github.com/lufox-digital/t3x-nr-mcp-agent",
+    "nr-browser-ai": "https://github.com/lufox-digital/t3x-nr-browser-ai",
+    "nr-repurpose": "https://github.com/lufox-digital/t3x-nr-repurpose",
+    "cowriter": "https://github.com/lufox-digital/t3x-cowriter",
+    "nr-landingpage": "https://github.com/lufox-digital/nr-landingpage",
 }
 
 

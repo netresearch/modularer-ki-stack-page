@@ -190,7 +190,7 @@ watch(canInteract, (active) => {
       <div v-if="canInteract && preview" class="nr-progress-tooltip" role="tooltip" :style="tooltipStyle">{{ previewText }}</div>
     </Teleport>
     <div class="nr-progress-meta">
-      <a href="https://www.netresearch.de/">Netresearch DTT GmbH</a>
+      <a href="https://www.lufox.de/">Lufox Digital GmbH</a>
       <NrReturn v-if="returnPage" />
       <span v-else class="nr-section-progress">{{ isAppendix ? 'Anhang · nicht mitgezählt' : isIntro ? 'Auftakt' : 'Abschnitt ' + currentSection.number + '/' + sections.length + ' · ' + currentSection.title }}</span>
       <span class="nr-slide-progress">{{ isAppendix ? appendixLabel : 'Folie ' + talkPage + '/' + talkTotal }}</span>
