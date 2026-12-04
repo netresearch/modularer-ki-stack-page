@@ -18,7 +18,7 @@ nav:
   menu: Menü
   theme: Dunkelmodus
   portfolio: Open-Source-Portfolio
-  portfolio_href: https://netresearch.github.io/de/
+  portfolio_href: https://lufox-digital.github.io/de/
   items:
     - {href: '#stack', label: Aufgaben}
     - {href: '#reifegrad', label: Module}
@@ -126,7 +126,7 @@ stack:
     title: Browser-KI ist ein eigenständiger Weg
     text: 'nr-browser-ai beantwortet Fragen zur aktuellen Seite direkt auf geeigneten Geräten mit Chrome. Es benötigt weder nr-llm noch Vault oder Passkeys und führt keine zentralen Nutzungsprotokolle oder Budgets. Ein initialer Modelldownload ist erforderlich; andere Besucher erhalten die konfigurierte Ersatzansicht.'
     label: Browser-KI und ihre Grenzen ansehen
-    href: https://netresearch.github.io/t3x-nr-browser-ai/de/
+    href: https://lufox-digital.github.io/t3x-nr-browser-ai/de/
 maturity:
   heading: Alle zehn Module im Vergleich
   lead: 'GitHub-Release und Composer-Voraussetzungen stammen aus demselben Release-Tag, soweit ein Release vorliegt. Der Reifegrad stammt aus dem Produktmanifest, dem Portfolio oder der Extension-Deklaration. Jeder Wert besitzt einen Quelllink.'
@@ -183,7 +183,7 @@ docs:
   portfolio: Zum gesamten Open-Source-Portfolio
   adr: Architekturentscheidungen von nr-llm (EN)
   impact: Messdaten zur Open-Source-Nutzung
-  impact_href: https://netresearch.github.io/maint/de/
+  impact_href: https://lufox-digital.github.io/maint/de/
   tugle: "Vortrag: KI in TYPO3 · TUGLE, 3. November 2026"
   mtug: Folien vom Münchner TYPO3-Treffen am 9. November 2026
 evidence:
@@ -222,7 +222,7 @@ footer:
   reviewed: Inhalte geprüft
   links:
     - {href: 'https://www.lufox.de/', label: lufox.de}
-    - {href: 'https://netresearch.github.io/de/', label: Open-Source-Portfolio}
+    - {href: 'https://lufox-digital.github.io/de/', label: Open-Source-Portfolio}
     - {href: 'https://www.lufox.de/impressum/', label: Impressum}
     - {href: 'https://www.lufox.de/datenschutz/', label: Datenschutz}
     - {href: 'https://github.com/netresearch/modularer-ki-stack-page', label: Quellcode}

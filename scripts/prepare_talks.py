@@ -138,8 +138,8 @@ def prepare(root=ROOT):
     slides = slides.replace('Sebastian Mendel · Netresearch</div>', 'Sebastian Mendel · Netresearch<br>9. November 2026</div>', 1)
     slides = slides.replace('download: ./KI-in-TYPO3.pdf', 'download: ./MTUG-KI-in-TYPO3.pdf')
     slides = slides.replace('exportFilename: KI-in-TYPO3', 'exportFilename: MTUG-KI-in-TYPO3')
-    slides = slides.replace('print-href="https://netresearch.github.io/modularer-ki-stack-page/vortraege/vorlage/',
-                            'print-href="https://netresearch.github.io/modularer-ki-stack-page/vortraege/mtug-2026-11-09/')
+    slides = slides.replace('print-href="https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/vorlage/',
+                            'print-href="https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/mtug-2026-11-09/')
     (target / 'slides.md').write_text(slides)
     package['name'] = 'mtug-2026-11-09-ki-in-typo3'
     package['scripts']['export'] = 'slidev export slides.md --output public/MTUG-KI-in-TYPO3.pdf'

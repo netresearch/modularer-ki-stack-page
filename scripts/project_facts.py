@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from urllib.parse import urlsplit
 
 PRODUCT_MANIFESTS = {
-    name: f"https://netresearch.github.io/t3x-{name}/project-manifest.json"
+    name: f"https://lufox-digital.github.io/t3x-{name}/project-manifest.json"
     for name in ("nr-llm", "nr-browser-ai", "nr-mcp-agent")
 }
 STAGES = {"concept", "poc", "alpha", "beta", "stable", "maintenance"}
@@ -72,7 +72,7 @@ def merge_product(name, repository, central, own, composer, ext_emconf, release,
         stage_source = PRODUCT_MANIFESTS[name]
     elif central.get("stage"):
         stage = central["stage"]
-        stage_source = central.get("stage_source") or "https://netresearch.github.io/projects.json"
+        stage_source = central.get("stage_source") or "https://lufox-digital.github.io/projects.json"
     else:
         stage = state.group(1) if state else None
         stage_source = None

@@ -170,7 +170,7 @@ class PrepareTalkTests(unittest.TestCase):
                 self.assertIn('href="../#/999"', self.proof.read_text())
 
     def test_pdf_proof_link_uses_event_while_template_reference_stays_neutral(self):
-        neutral = 'https://netresearch.github.io/modularer-ki-stack-page/vortraege/vorlage/'
+        neutral = 'https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/vorlage/'
         (self.master / 'slides.md').write_text(SLIDES + (
             f'<NrLink href="pruefbeispiel/index.html" print-href="{neutral}pruefbeispiel/index.html">Proof</NrLink>\n'
             f'<NrLink href="{neutral}">Current template</NrLink>\n'

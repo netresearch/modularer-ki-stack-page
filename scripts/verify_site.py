@@ -37,7 +37,7 @@ REQUIRED_META = (
 
 # Everything the page loads must come from this origin: the page argues for data
 # sovereignty, so a third-party font or script request contradicts its own text.
-ALLOWED_ASSET_PREFIXES = ("https://netresearch.github.io/",)
+ALLOWED_ASSET_PREFIXES = ("https://lufox-digital.github.io/",)
 
 
 def strip_markup(html: str) -> str:
@@ -128,8 +128,8 @@ def main() -> int:
     if error_page.is_file():
         markup = error_page.read_text(encoding="utf-8")
         for marker in ('name="robots" content="noindex, follow"', 'class="nr-error-page"', 'data-nr-shell',
-                       'href="https://netresearch.github.io/modularer-ki-stack-page/en/"',
-                       'href="https://netresearch.github.io/modularer-ki-stack-page/"', 'lang="de"'):
+                       'href="https://lufox-digital.github.io/modularer-ki-stack-page/en/"',
+                       'href="https://lufox-digital.github.io/modularer-ki-stack-page/"', 'lang="de"'):
             if marker not in markup:
                 errors.append(f"404.html: missing error-page recovery contract: {marker}")
         if 'rel="canonical"' in markup or 'rel="alternate"' in markup or 'http-equiv="refresh"' in markup.lower():

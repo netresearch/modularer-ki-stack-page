@@ -1,7 +1,7 @@
 # Modular AI stack for TYPO3
 
 Business and technical entry point for the Lufox AI modules, published at
-<https://netresearch.github.io/modularer-ki-stack-page/>. German is at `/`,
+<https://lufox-digital.github.io/modularer-ki-stack-page/>. German is at `/`,
 English at `/en/`. `content/` holds copy, `templates/` holds markup and
 `public/assets/` holds local fonts, styling, scripts and previews.
 
@@ -124,12 +124,12 @@ and short viewports against the actual built pages.
 
 ## Presentations
 
-The event-neutral [template](https://netresearch.github.io/modularer-ki-stack-page/vortraege/vorlage/)
+The event-neutral [template](https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/vorlage/)
 is maintained in `talks/vorlage/source/`. The upcoming MTUG edition is derived
 from it by `scripts/prepare_talks.py`. The TUGLE edition from 3 November is a
 frozen archive: never edit or rebuild its source, PDF or snapshot.
 
-The [MTUG edition](https://netresearch.github.io/modularer-ki-stack-page/vortraege/mtug-2026-11-09/)
+The [MTUG edition](https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/mtug-2026-11-09/)
 uses the corrected user-group abbreviation. Previously shared `tmuc-2026-11-09`
 links still work, including slide positions and PDF downloads.
 

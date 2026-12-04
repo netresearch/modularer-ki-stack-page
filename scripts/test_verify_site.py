@@ -23,7 +23,7 @@ from verify_site import count_brand_logos
 
 class BrandLogoTest(unittest.TestCase):
     def test_relative_and_absolute_symbol_sources_are_counted(self):
-        for prefix in ("", "../", "../../../", "https://netresearch.github.io/modularer-ki-stack-page/"):
+        for prefix in ("", "../", "../../../", "https://lufox-digital.github.io/modularer-ki-stack-page/"):
             with self.subTest(prefix=prefix):
                 self.assertEqual(count_brand_logos(f'<img src="{prefix}assets/site-shell/lufox-symbol-only.svg" alt="Netresearch">'), 1)
 

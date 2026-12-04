@@ -39,7 +39,7 @@ def card(content: dict) -> str:
 header{{height:108px;background:#FFFFFF;display:flex;align-items:center;padding:16px 64px;border-bottom:1px solid #15171C1F}}
 header img{{height:44px;width:auto}}main{{padding:42px 64px}}.eyebrow{{font:800 22px Manrope;display:flex;align-items:center;gap:12px}}.eyebrow::before{{content:'';width:10px;height:10px;border-radius:50%;background:#2563EB}}
 h1{{font:800 64px/1.1 Manrope;letter-spacing:-.03em;margin:20px 0;max-width:1000px}}p{{margin:0;max-width:1050px;color:#3D4048}}footer{{position:absolute;bottom:0;left:0;width:100%;height:58px;background:#15171C;color:#F5F3EE;display:flex;align-items:center;justify-content:space-between;padding:0 64px;font-size:18px}}
-</style><header><img src="{logo}" alt="Lufox"></header><main><div class="eyebrow">Open Source · TYPO3</div><h1>{html.escape(content['meta']['og_title'])}</h1><p>{html.escape(content['meta']['og_description'])}</p></main><footer><span>Lufox Digital GmbH</span><span>netresearch.github.io</span></footer></html>"""
+</style><header><img src="{logo}" alt="Lufox"></header><main><div class="eyebrow">Open Source · TYPO3</div><h1>{html.escape(content['meta']['og_title'])}</h1><p>{html.escape(content['meta']['og_description'])}</p></main><footer><span>Lufox Digital GmbH</span><span>lufox-digital.github.io</span></footer></html>"""
 
 
 async def main() -> None:
