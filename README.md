@@ -31,7 +31,7 @@ it exercises task selection, reflow, the mobile menu's Escape/focus behaviour
 and the colour switch. Set `PUPPETEER_EXECUTABLE_PATH` to reuse an installed Chrome.
 These checks do not certify complete WCAG AA or AAA conformance.
 The DOM regression check supplies literal markup and deceptive repository URLs:
-text remains text, and only HTTPS links to Netresearch repositories on GitHub
+text remains text, and only HTTPS links to Lufox repositories on GitHub
 remain clickable.
 
 ## Fact provenance
@@ -82,7 +82,7 @@ TYPO3 RequestFactory path after activation and clients bound to guard factories,
 subject to policy, configured exceptions and operating mode. Vault requires the
 optional adapter integration; independent SDK/Guzzle clients, direct cURL or
 socket calls and early bootstrap calls require separate integration. See the
-[release-tagged security boundary](https://github.com/netresearch/typo3_http_guard/blob/v0.1.4/Documentation/Security/Index.rst).
+[release-tagged security boundary](https://github.com/lufox-digital/typo3_http_guard/blob/v0.1.4/Documentation/Security/Index.rst).
 The shared colour preference uses `nr-theme`, with migration
 from the earlier `nr-color-theme` key.
 

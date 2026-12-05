@@ -17,7 +17,7 @@ import yaml
 class OfflineBuildTest(unittest.TestCase):
     def test_bilingual_inventory_and_security_group_include_http_guard(self):
         self.assertEqual(len(build.REPOS), 10)
-        self.assertEqual(build.REPOS["nr-http-guard"], "https://github.com/netresearch/typo3_http_guard")
+        self.assertEqual(build.REPOS["nr-http-guard"], "https://github.com/lufox-digital/typo3_http_guard")
         for lang in build.LANGS:
             with self.subTest(language=lang):
                 content = yaml.safe_load((build.ROOT / "content" / f"{lang}.yaml").read_text())

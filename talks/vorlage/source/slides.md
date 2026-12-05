@@ -9,7 +9,7 @@ talkPage: 1
 talkTotal: 35
 appendix: ""
 title: "KI in TYPO3"
-author: "Sebastian Mendel · Netresearch"
+author: "Sebastian Mendel · Lufox"
 info: |
   KI in TYPO3: Anwendungen, gemeinsame KI-Grundlagen und Agenten. Neutrale, fortlaufend gepflegte Vorlage.
 aspectRatio: 16/9
@@ -50,7 +50,7 @@ export:
 
 <div class="nr-topics"><span>Erfahrungen mit nr-llm und darauf aufbauenden Anwendungen</span></div>
 
-<div class="nr-author">Sebastian Mendel · Netresearch</div>
+<div class="nr-author">Sebastian Mendel · Lufox</div>
 
 <div class="nr-motif" aria-hidden="true"><i></i><i></i><i></i></div>
 
@@ -206,7 +206,7 @@ title: "Weitere Möglichkeiten in unserer Demo"
 <div><dt>Formulare bedienen</dt><dd>Eine Wetterabfrage in natürlicher Sprache formulieren – mit Browser AI.</dd></div>
 </dl>
 
-<div class="nr-detail-links" aria-label="Demo und Quellen"><NrLink screen-only class="nr-jump" href="https://typo3-demo.netresearch.de/typo3/module/nr/mcp/agent/chat/conversation">KI-Chat</NrLink><NrLink screen-only class="nr-jump" href="https://github.com/netresearch/typo3-demo/blob/54656cc6a107af0f801c5cc1f51df300f9fc5eb4/data/seed-extensions.sql#L7933">MCP-Beispiel</NrLink><NrLink screen-only class="nr-jump" href="https://typo3-demo.netresearch.de/extensions/browser-ai-form-assistant">Formular-Demo</NrLink></div>
+<div class="nr-detail-links" aria-label="Demo und Quellen"><NrLink screen-only class="nr-jump" href="https://typo3-demo.netresearch.de/typo3/module/nr/mcp/agent/chat/conversation">KI-Chat</NrLink><NrLink screen-only class="nr-jump" href="https://github.com/lufox-digital/typo3-demo/blob/54656cc6a107af0f801c5cc1f51df300f9fc5eb4/data/seed-extensions.sql#L7933">MCP-Beispiel</NrLink><NrLink screen-only class="nr-jump" href="https://typo3-demo.netresearch.de/extensions/browser-ai-form-assistant">Formular-Demo</NrLink></div>
 
 
 ---
@@ -310,7 +310,7 @@ title: "Die KI-Anbindung in jeder Extension neu bauen?"
 <p class="nr-ownership">Die Fachfunktion und ihr Ablauf bleiben in der jeweiligen Extension.</p>
 </div>
 
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://lufox-digital.github.io/modularer-ki-stack-page/">Modularer KI-Stack im Überblick</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm">nr-llm: Projekt und Dokumentation</NrLink></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://lufox-digital.github.io/modularer-ki-stack-page/">Modularer KI-Stack im Überblick</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm">nr-llm: Projekt und Dokumentation</NrLink></div></div>
 
 
 ---
@@ -362,7 +362,7 @@ title: "Wie verwenden Aufgaben dieselben Vorgaben?"
 
 <p class="nr-takeaway">Die Aufgabe verbindet Eingabe und Konfiguration; gemeinsame Anweisungen werden wiederverwendet.</p>
 <p class="nr-limit">Eine Prompt-Anweisung ist noch kein Nachweis, dass das Ergebnis sie einhält.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://typo3-demo.netresearch.de/typo3/module/nrllm/configurations">Konfigurationen öffnen</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Tasks.rst">Tasks: Eingabe und Konfiguration</NrLink></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://typo3-demo.netresearch.de/typo3/module/nrllm/configurations">Konfigurationen öffnen</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Tasks.rst">Tasks: Eingabe und Konfiguration</NrLink></div></div>
 
 
 ---
@@ -729,7 +729,7 @@ title: "Welche weiteren Grundlagen gibt es für TYPO3?"
 # Welche weiteren Grundlagen gibt es für TYPO3?
 
 <div class="nr-resources nr-ecosystem-grid">
-<section><h2>KI-Schicht für Extensions</h2><p class="nr-resource-description">Gemeinsame Anbindung für eigene KI-Funktionen.</p><ul class="nr-resource-links"><li><NrLink href="https://github.com/netresearch/t3x-nr-llm">Netresearch · nr-llm</NrLink></li><li><NrLink href="https://github.com/b13/aim">b13 · AiM (Alpha)</NrLink></li><li><NrLink href="https://docs.typo3.org/p/nitsan/ns-t3af/main/en-us/Index.html">NITSAN / T3Planet · AI Foundation</NrLink></li><li><NrLink href="https://www.louis.info/leistungen/technologien/typo3-extensions/">LOUIS INTERNET · LIA Middleware AI</NrLink><span class="nr-resource-meta">Für Extensions und Eigenentwicklungen · kommerziell</span></li></ul></section>
+<section><h2>KI-Schicht für Extensions</h2><p class="nr-resource-description">Gemeinsame Anbindung für eigene KI-Funktionen.</p><ul class="nr-resource-links"><li><NrLink href="https://github.com/lufox-digital/t3x-nr-llm">Lufox · nr-llm</NrLink></li><li><NrLink href="https://github.com/b13/aim">b13 · AiM (Alpha)</NrLink></li><li><NrLink href="https://docs.typo3.org/p/nitsan/ns-t3af/main/en-us/Index.html">NITSAN / T3Planet · AI Foundation</NrLink></li><li><NrLink href="https://www.louis.info/leistungen/technologien/typo3-extensions/">LOUIS INTERNET · LIA Middleware AI</NrLink><span class="nr-resource-meta">Für Extensions und Eigenentwicklungen · kommerziell</span></li></ul></section>
 <section><h2>MCP-Zugang zu TYPO3</h2><p class="nr-resource-description">TYPO3-Werkzeuge für externe Assistenten.</p><ul class="nr-resource-links"><li><NrLink href="https://github.com/hauptsacheNet/typo3-mcp-server">hauptsache.net · TYPO3 MCP Server</NrLink></li><li><NrLink href="https://github.com/marekskopal/typo3-mcp-server">Marek Skopal · TYPO3 MCP Server</NrLink></li><li><NrLink href="https://github.com/autodudesde/ai-suite#mcp-server-optional-sub-extension">AutoDudes · AI Suite MCP (Zusatz)</NrLink></li></ul></section>
 </div>
 
@@ -801,7 +801,7 @@ title: "Links zu Demos und Anwendungen"
 
 # Links zu Demos und Anwendungen
 
-<div class="nr-resources"><section><h2>Präsentation und Demo</h2><ul class="nr-resource-links"><li><NrLink href="https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/vorlage/">Aktuelle neutrale Präsentation</NrLink></li><li><NrLink href="https://github.com/netresearch/modularer-ki-stack-page/blob/main/talks/vorlage/QUELLEN.md#bildnachweise">Bildnachweise und Aufnahmedaten</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/">Öffentliche TYPO3-Demo</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/typo3/main">TYPO3-Backend · Anmeldung nötig</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/extensions/ai-search">AI Search · Backend-Vorschau</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/?id=10114">Landingpage-Entwurf · Backend-Vorschau</NrLink></li><li><NrLink href="https://www.netresearch.de/blog/ki-kennzeichnung-auf-websites-was-jetzt-wirklich-gekennzeichnet-werden-muss/">Ausgangsartikel des Repurpose-Beispiels</NrLink></li></ul></section><section><h2>Anwendungen und Beschreibungen</h2><ul class="nr-resource-links"><li><NrLink href="https://github.com/netresearch/t3x-cowriter">Cowriter</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/extensions">AI Search · Demo-Übersicht</NrLink></li><li><NrLink href="https://github.com/netresearch/t3x-nr-repurpose">Repurpose</NrLink></li><li><NrLink href="https://github.com/netresearch/t3x-nr-mcp-agent">Backend-Agent</NrLink></li><li><NrLink href="https://github.com/netresearch/nr-landingpage">Landingpage</NrLink></li></ul></section></div><div class="nr-controls"></div>
+<div class="nr-resources"><section><h2>Präsentation und Demo</h2><ul class="nr-resource-links"><li><NrLink href="https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/vorlage/">Aktuelle neutrale Präsentation</NrLink></li><li><NrLink href="https://github.com/lufox-digital/modularer-ki-stack-page/blob/main/talks/vorlage/QUELLEN.md#bildnachweise">Bildnachweise und Aufnahmedaten</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/">Öffentliche TYPO3-Demo</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/typo3/main">TYPO3-Backend · Anmeldung nötig</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/extensions/ai-search">AI Search · Backend-Vorschau</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/?id=10114">Landingpage-Entwurf · Backend-Vorschau</NrLink></li><li><NrLink href="https://www.netresearch.de/blog/ki-kennzeichnung-auf-websites-was-jetzt-wirklich-gekennzeichnet-werden-muss/">Ausgangsartikel des Repurpose-Beispiels</NrLink></li></ul></section><section><h2>Anwendungen und Beschreibungen</h2><ul class="nr-resource-links"><li><NrLink href="https://github.com/lufox-digital/t3x-cowriter">Cowriter</NrLink></li><li><NrLink href="https://typo3-demo.netresearch.de/extensions">AI Search · Demo-Übersicht</NrLink></li><li><NrLink href="https://github.com/lufox-digital/t3x-nr-repurpose">Repurpose</NrLink></li><li><NrLink href="https://github.com/lufox-digital/t3x-nr-mcp-agent">Backend-Agent</NrLink></li><li><NrLink href="https://github.com/lufox-digital/nr-landingpage">Landingpage</NrLink></li></ul></section></div><div class="nr-controls"></div>
 
 
 ---
@@ -819,7 +819,7 @@ title: "Quellen zu KI-Grundlagen und MCP"
 
 # Quellen zu KI-Grundlagen und MCP
 
-<div class="nr-resources"><section><h2>Technische Grundlage</h2><ul class="nr-resource-links"><li><NrLink href="https://lufox-digital.github.io/modularer-ki-stack-page/">Modularer KI-Stack · Module und Voraussetzungen</NrLink></li><li><NrLink href="https://github.com/netresearch/t3x-nr-llm">nr-llm · Projekt und Dokumentation</NrLink></li><li><NrLink href="https://github.com/netresearch/t3x-nr-llm/tree/5b6fca6de8d9593638486c0baca9424934bdc231">nr-llm 0.43.19 · geprüft am 6.11.2026</NrLink></li><li><NrLink href="https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture">MCP · Architektur von Client und Server</NrLink></li><li><NrLink href="https://a2a-protocol.org/latest/topics/a2a-and-mcp/">A2A und MCP · offizielle Einordnung</NrLink></li><li><NrLink href="https://symfony.com/doc/current/ai/components/platform.html">Symfony AI Platform · PHP-Unterbau</NrLink></li></ul></section><section><h2>KI-Schichten und MCP-Server</h2><ul class="nr-resource-links"><li><NrLink href="https://github.com/b13/aim">b13 AiM · TYPO3-KI-Schicht</NrLink></li><li><NrLink href="https://docs.typo3.org/p/nitsan/ns-t3af/main/en-us/Index.html">NITSAN / T3Planet · AI Foundation</NrLink></li><li><NrLink href="https://www.louis.info/leistungen/technologien/typo3-extensions/">LOUIS INTERNET · LIA Middleware AI</NrLink></li><li><NrLink href="https://docs.typo3.org/p/madj2k/t3-ai-assistant/main/en-us/Introduction/ArchitectureOverview.html">Madj2k AI Core + TYPO3 AI Assistant</NrLink></li><li><NrLink href="https://github.com/hauptsacheNet/typo3-mcp-server">hauptsache.net · TYPO3 MCP Server</NrLink></li><li><NrLink href="https://github.com/marekskopal/typo3-mcp-server">Marek Skopal · TYPO3 MCP Server</NrLink></li><li><NrLink href="https://github.com/autodudesde/ai-suite#mcp-server-optional-sub-extension">AutoDudes · AI Suite MCP (Zusatz)</NrLink></li></ul></section></div><div class="nr-controls"></div>
+<div class="nr-resources"><section><h2>Technische Grundlage</h2><ul class="nr-resource-links"><li><NrLink href="https://lufox-digital.github.io/modularer-ki-stack-page/">Modularer KI-Stack · Module und Voraussetzungen</NrLink></li><li><NrLink href="https://github.com/lufox-digital/t3x-nr-llm">nr-llm · Projekt und Dokumentation</NrLink></li><li><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/tree/5b6fca6de8d9593638486c0baca9424934bdc231">nr-llm 0.43.19 · geprüft am 6.11.2026</NrLink></li><li><NrLink href="https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture">MCP · Architektur von Client und Server</NrLink></li><li><NrLink href="https://a2a-protocol.org/latest/topics/a2a-and-mcp/">A2A und MCP · offizielle Einordnung</NrLink></li><li><NrLink href="https://symfony.com/doc/current/ai/components/platform.html">Symfony AI Platform · PHP-Unterbau</NrLink></li></ul></section><section><h2>KI-Schichten und MCP-Server</h2><ul class="nr-resource-links"><li><NrLink href="https://github.com/b13/aim">b13 AiM · TYPO3-KI-Schicht</NrLink></li><li><NrLink href="https://docs.typo3.org/p/nitsan/ns-t3af/main/en-us/Index.html">NITSAN / T3Planet · AI Foundation</NrLink></li><li><NrLink href="https://www.louis.info/leistungen/technologien/typo3-extensions/">LOUIS INTERNET · LIA Middleware AI</NrLink></li><li><NrLink href="https://docs.typo3.org/p/madj2k/t3-ai-assistant/main/en-us/Introduction/ArchitectureOverview.html">Madj2k AI Core + TYPO3 AI Assistant</NrLink></li><li><NrLink href="https://github.com/hauptsacheNet/typo3-mcp-server">hauptsache.net · TYPO3 MCP Server</NrLink></li><li><NrLink href="https://github.com/marekskopal/typo3-mcp-server">Marek Skopal · TYPO3 MCP Server</NrLink></li><li><NrLink href="https://github.com/autodudesde/ai-suite#mcp-server-optional-sub-extension">AutoDudes · AI Suite MCP (Zusatz)</NrLink></li></ul></section></div><div class="nr-controls"></div>
 
 
 ---
@@ -863,7 +863,7 @@ title: "Formale Vorgaben werden maschinell geprüft"
 
 
 
-<p class="nr-takeaway">Ein gültiges Format belegt noch keine korrekte Aussage.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="pruefbeispiel/index.html" print-href="https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/vorlage/pruefbeispiel/index.html">Ausgeführtes Prüfbeispiel</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Feature/CompletionService.php">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Ein gültiges Format belegt noch keine korrekte Aussage.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="pruefbeispiel/index.html" print-href="https://lufox-digital.github.io/modularer-ki-stack-page/vortraege/vorlage/pruefbeispiel/index.html">Ausgeführtes Prüfbeispiel</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Feature/CompletionService.php">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -885,7 +885,7 @@ title: "Qualität wird an Beispielaufgaben gemessen"
 
 
 
-<p class="nr-takeaway">Evaluationen laufen gesondert. Eine Prüfung im Arbeitsablauf muss die Anwendung zusätzlich einbinden.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Developer/QualityEvaluation.rst">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Evaluationen laufen gesondert. Eine Prüfung im Arbeitsablauf muss die Anwendung zusätzlich einbinden.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Developer/QualityEvaluation.rst">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -907,7 +907,7 @@ title: "Skills werden als Prompt-Kontext eingebunden"
 
 
 
-<p class="nr-takeaway">Skill-Text liefert Kontext. Zugehörige Skripte und Dateien werden nicht ausgeführt oder nachgeladen.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Skills.rst">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Skill-Text liefert Kontext. Zugehörige Skripte und Dateien werden nicht ausgeführt oder nachgeladen.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Skills.rst">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -929,7 +929,7 @@ title: "MCP verbindet den Agenten mit Werkzeugen"
 
 
 
-<p class="nr-takeaway">In diesem Ablauf ist TYPO3 der MCP-Client. Der externe Server führt das Werkzeug aus.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/McpServers.rst">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">In diesem Ablauf ist TYPO3 der MCP-Client. Der externe Server führt das Werkzeug aus.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/McpServers.rst">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -951,7 +951,7 @@ title: "Ein Agent arbeitet in einer begrenzten Schleife"
 
 
 
-<p class="nr-takeaway">Das Modell schlägt Schritte vor; nr-llm steuert Ausführung, Pausen und Grenzen.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolLoopService.php">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Das Modell schlägt Schritte vor; nr-llm steuert Ausführung, Pausen und Grenzen.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolLoopService.php">Funktionsweise und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -973,7 +973,7 @@ title: "Wie bindet eine eigene Extension nr-llm ein?"
 
 
 
-<p class="nr-takeaway">nr-llm übernimmt die Modellanbindung. Die Extension gestaltet den fachlichen Ablauf.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Feature/CompletionServiceInterface.php">Schnittstellen und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">nr-llm übernimmt die Modellanbindung. Die Extension gestaltet den fachlichen Ablauf.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Feature/CompletionServiceInterface.php">Schnittstellen und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -995,7 +995,7 @@ title: "Woher kommen Kontext und Wissen?"
 
 
 
-<p class="nr-takeaway">Das Modell sieht bereitgestellte oder abgerufene Quellen – keinen automatischen Wissensbestand.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/Builtin/SiteRagQueryTool.php">Schnittstellen und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Das Modell sieht bereitgestellte oder abgerufene Quellen – keinen automatischen Wissensbestand.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/Builtin/SiteRagQueryTool.php">Schnittstellen und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -1017,7 +1017,7 @@ title: "Was passiert bei Fehlern oder zu viel Kontext?"
 
 
 
-<p class="nr-takeaway">Die Anwendung braucht einen Fehlerpfad; Wiederholung und Fallback lösen nicht jedes Problem.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Provider/AbstractProvider.php">Schnittstellen und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Die Anwendung braucht einen Fehlerpfad; Wiederholung und Fallback lösen nicht jedes Problem.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Provider/AbstractProvider.php">Schnittstellen und Quellbeleg</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -1039,7 +1039,7 @@ title: "Ein Modellwechsel braucht einen Eignungstest"
 
 
 
-<p class="nr-takeaway">Eine gemeinsame Schnittstelle macht Modelle nicht fachlich austauschbar.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Models.rst">Modellwahl und Fähigkeiten</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Provider/Middleware/FallbackMiddleware.php">Rückfall im Quellcode</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Eine gemeinsame Schnittstelle macht Modelle nicht fachlich austauschbar.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Models.rst">Modellwahl und Fähigkeiten</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Provider/Middleware/FallbackMiddleware.php">Rückfall im Quellcode</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -1061,7 +1061,7 @@ title: "Werkzeugzugriff braucht mehrere Freigaben"
 
 
 
-<p class="nr-takeaway">Eine Zustimmung ersetzt weder Nutzerrechte noch Werkzeug- und Datengrenzen.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolCallPolicy.php">Werkzeugrechte im Quellcode</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Tools.rst">Schreibrechte und Freigaben</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Eine Zustimmung ersetzt weder Nutzerrechte noch Werkzeug- und Datengrenzen.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolCallPolicy.php">Werkzeugrechte im Quellcode</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Tools.rst">Schreibrechte und Freigaben</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -1083,7 +1083,7 @@ title: "Betrieb braucht Messwerte und Löschroutinen"
 
 
 
-<p class="nr-takeaway">Kosten sind Schätzungen. Eine Löschfrist wirkt erst durch einen geplanten Löschlauf.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/AgentRuns.rst">Run-Timeline und Grenzen</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/DataRetention.rst">Aufbewahrung und Löschlauf</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Kosten sind Schätzungen. Eine Löschfrist wirkt erst durch einen geplanten Löschlauf.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/AgentRuns.rst">Run-Timeline und Grenzen</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/DataRetention.rst">Aufbewahrung und Löschlauf</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -1127,7 +1127,7 @@ title: "Wie begrenzen wir Kosten?"
 
 
 
-<p class="nr-takeaway">Parallele Aufrufe können das Budget überschreiten. Die Vorabprüfung garantiert keine harte Kostengrenze.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/UserBudgets.rst">Budgets und ihre Grenzen</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
+<p class="nr-takeaway">Parallele Aufrufe können das Budget überschreiten. Die Vorabprüfung garantiert keine harte Kostengrenze.</p><div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/UserBudgets.rst">Budgets und ihre Grenzen</NrLink></div><div class="nr-jump-links"><NrJump :page="38">Themenübersicht</NrJump><NrJump :page="35" back>Zur Diskussion</NrJump></div></div>
 
 
 ---
@@ -1168,7 +1168,7 @@ title: "Welche gemeinsame KI-Schicht passt zur Integration?"
 # Welche gemeinsame KI-Schicht passt zur Integration?
 
 <table class="nr-foundation-table"><thead><tr><th>Grundlage</th><th>Schwerpunkt</th><th>Für die Auswahl prüfen</th></tr></thead><tbody>
-<tr><td><NrLink href="https://github.com/netresearch/t3x-nr-llm">Netresearch nr-llm</NrLink></td><td>Dienste, Konfigurationen, Tasks und Werkzeuge</td><td>Passende API und Regeln für die eigene Anwendung</td></tr>
+<tr><td><NrLink href="https://github.com/lufox-digital/t3x-nr-llm">Lufox nr-llm</NrLink></td><td>Dienste, Konfigurationen, Tasks und Werkzeuge</td><td>Passende API und Regeln für die eigene Anwendung</td></tr>
 <tr><td><NrLink href="https://github.com/b13/aim">b13 AiM · Alpha</NrLink></td><td>KI-Proxy, Routing und Regeln; Symfony-AI-Bridges</td><td>Benötigte Bridges und Änderungen der Alpha-API</td></tr>
 <tr><td><NrLink href="https://docs.typo3.org/p/nitsan/ns-t3af/main/en-us/DeveloperGuide/ExtensionIntegration/Index.html">T3Planet AI Foundation</NrLink></td><td>Service-API, Provider, Prompts, Kontext und MCP</td><td>Integration der eigenen Extension und Betriebsmodell</td></tr>
 <tr><td><NrLink href="https://www.louis.info/leistungen/technologien/typo3-extensions/">LIA Middleware AI</NrLink></td><td>Zentrale KI-Anbindung für Extensions und Eigenentwicklungen</td><td>Kommerziell; API und Lizenz beim Hersteller klären</td></tr>
@@ -1241,7 +1241,7 @@ title: "Wie prüft nr-llm die Treue zur Quelle?"
 <ol class="nr-flow" style="--steps:3"><li><span class="nr-flow-number">01</span><h2>Anwendung liefert</h2><p>Auftrag, fertigen Entwurf und Originalquellen; dazu konkrete Prüffragen.</p></li><li><span class="nr-flow-number">02</span><h2>nr-llm bewertet</h2><p>Der DecisionService lässt ein Modell die Kriterien bewerten und liefert ein strukturiertes Ergebnis.</p></li><li><span class="nr-flow-number">03</span><h2>Anwendung entscheidet</h2><p>Schwellenwerte, Überarbeitung und menschliche Freigabe bleiben Teil des Arbeitsablaufs.</p></li></ol>
 <p class="nr-flow-note">Beispiel: „Ist der 4. November in der Quelle belegt?“ Im Schema-Beispiel wurde diese Bewertung nicht ausgeführt.</p>
 <p class="nr-takeaway">Seit 0.39 als allgemeiner Dienst verfügbar. Auch ein Prüfergebnis ist kein Wahrheitsbeweis.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/DecisionService.rst">DecisionService und Einbindung</NrLink></div><div class="nr-jump-links"><NrJump :page="59">AI Search und Repurpose</NrJump><NrJump :page="20" back>Zurück zur Qualitätsfrage</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/DecisionService.rst">DecisionService und Einbindung</NrLink></div><div class="nr-jump-links"><NrJump :page="59">AI Search und Repurpose</NrJump><NrJump :page="20" back>Zurück zur Qualitätsfrage</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
 
 
 ---
@@ -1269,7 +1269,7 @@ title: "Welche Daten dürfen zu welchem Anbieter?"
 </tbody></table>
 <p class="nr-flow-note">Festgelegte Policy: read_source und search_code gehören zur Klasse sourceCode. Bei externalGlobal + enforce sind sie auch für Admins gesperrt.</p>
 <p class="nr-limit">Der Modellname entscheidet nicht über die Zone. Lokaler Open-Source-Code wird dabei genauso eingestuft wie vertraulicher Projektcode.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Domain/Enum/TrustZone.php">Zonen und Zuordnung</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolDataClassResolver.php">Werkzeugklassen</NrLink></div><div class="nr-jump-links"><NrJump :page="58">Grenzen verstehen</NrJump><NrJump :page="24" back>Zurück zur Datenfrage</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Domain/Enum/TrustZone.php">Zonen und Zuordnung</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolDataClassResolver.php">Werkzeugklassen</NrLink></div><div class="nr-jump-links"><NrJump :page="58">Grenzen verstehen</NrJump><NrJump :page="24" back>Zurück zur Datenfrage</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
 
 
 ---
@@ -1290,7 +1290,7 @@ title: "Wo liegen die Grenzen der Datenprüfung?"
 <div class="nr-columns nr-columns-3"><section><h2>Deklaration</h2><p>Freitext wird nicht automatisch klassifiziert. Falsche Angaben zu Datenklasse oder Provider-Zone werden nicht inhaltlich erkannt.</p></section><section><h2>Werkzeuge</h2><p>Eigene Deklaration vor Gruppenklasse; sonst strengste Klasse. MCP übernimmt die Serverklasse und erzwingt sie auch bei observe.</p></section><section><h2>Tatsächliches Ziel</h2><p>Fallbacks zählen mit. Bei dynamischer Modellwahl können manche Aufrufpfade für Prüfung und Versand getrennt wählen.</p></section></div>
 <p class="nr-flow-note">Pfade mit übergebener ModelResolution, darunter der DecisionService, binden Prüfung und Versand an dieselbe Auflösung.</p>
 <p class="nr-takeaway">Ohne gültige Datenklasse kein MCP-Import. Die Policy erkennt weder sensible Inhalte noch den tatsächlichen Datenstandort.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr149CriteriaModeZoneFromTheResolvedModel.rst">Dynamische Modellwahl</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/Mcp/McpToolProvider.php">MCP-Klassifizierung</NrLink></div><div class="nr-jump-links"><NrJump :page="24" back>Zurück zur Datenfrage</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr149CriteriaModeZoneFromTheResolvedModel.rst">Dynamische Modellwahl</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/Mcp/McpToolProvider.php">MCP-Klassifizierung</NrLink></div><div class="nr-jump-links"><NrJump :page="24" back>Zurück zur Datenfrage</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
 
 
 ---
@@ -1311,7 +1311,7 @@ title: "Wie nutzen Anwendungen die Quellenprüfung?"
 <div class="nr-columns nr-columns-3"><section><h2>AI Search</h2><p>Eine Anti-Halluzinationsprüfung ist dokumentiert. Welchen nr-llm-Dienst sie intern aufruft, ist hier nicht verifiziert.</p></section><section><h2>Repurpose: Prüfpunkte</h2><p>PR 205: Briefing gegen das Original prüfen. Danach jeden fertigen Formattext erneut gegen das Original abgleichen.</p></section><section><h2>Repurpose: Ablauf</h2><p>Nach Kürzungen prüfen, vor Audio- und Medienproduktion. Automatische Bewertung getrennt von der redaktionellen Freigabe führen.</p></section></div>
 <p class="nr-flow-note">Im veröffentlichten Repurpose 0.14.0 fehlt der semantische Quellenabgleich. PR 205 implementiert ihn, ist aber noch nicht zusammengeführt oder veröffentlicht.</p>
 <p class="nr-takeaway">„Nicht geprüft“ und „Prüfung fehlgeschlagen“ dürfen nicht wie ein bestandenes Ergebnis erscheinen.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-repurpose/tree/09bc94e4deae0870b76671647b15cddf94998fb5">Repurpose 0.14.0 · geprüfter Stand</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-repurpose/pull/205">PR 205 · Implementierung</NrLink></div><div class="nr-jump-links"><NrJump :page="56">Bewertungsdienst</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-repurpose/tree/09bc94e4deae0870b76671647b15cddf94998fb5">Repurpose 0.14.0 · geprüfter Stand</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-repurpose/pull/205">PR 205 · Implementierung</NrLink></div><div class="nr-jump-links"><NrJump :page="56">Bewertungsdienst</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
 
 ---
 layout: nr
@@ -1331,7 +1331,7 @@ title: "Was können Begriffslisten prüfen?"
 <div class="nr-columns nr-columns-3"><section><h2>Geltung festlegen</h2><p>Listen den gewünschten Konfigurationen zuordnen. Ohne Zuordnung prüft diese Liste den Aufruf nicht.</p></section><section><h2>Begriffe abgleichen</h2><p>Sperrbegriffe dürfen nicht vorkommen. Pflichtbegriffe müssen in geeigneten Textantworten enthalten sein.</p></section><section><h2>Ausgabe stoppen</h2><p>Ein Verstoß blockiert die geprüfte Ausgabe. Im Agentenlauf wird ein betroffener Schreibaufruf nicht angeboten oder ausgeführt.</p></section></div>
 <p class="nr-flow-note">Beispiel: „Rabatt*“ erfasst auch „Rabattaktion“. Pflichtwörter gelten nicht für Kurztexte unter 30 Wörtern oder JSON.</p>
 <p class="nr-limit">Grenze: Keine Erkennung von Umschreibungen. Im Agentenlauf werden Schreibargumente geprüft; Chattext und Pflichtwörter sind ausgenommen.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/TermLists.rst">Begriffslisten und Ausnahmen</NrLink></div><div class="nr-jump-links"><NrJump :page="21" back>Zur Qualitätsübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/TermLists.rst">Begriffslisten und Ausnahmen</NrLink></div><div class="nr-jump-links"><NrJump :page="21" back>Zur Qualitätsübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
 
 
 ---
@@ -1352,7 +1352,7 @@ title: "Was passiert, wenn ein Anbieter ausfällt?"
 <div class="nr-columns nr-columns-3"><section><h2>Fehlerpause</h2><p>Der Circuit Breaker zählt geeignete Anbieterfehler. Nach der eingestellten Schwelle brechen weitere Aufrufe vorübergehend schnell ab.</p></section><section><h2>Ersatzweg</h2><p>Ein konfigurierter Fallback versucht ein anderes Ziel bei Verbindungsfehlern, Überlastung, Serverfehlern oder offenem Circuit Breaker.</p></section><section><h2>Erholung prüfen</h2><p>Nach der Pause wird ein Probeaufruf zugelassen. Erfolg schließt die Sperre; ein erneuter Fehler öffnet sie wieder.</p></section></div>
 <p class="nr-flow-note">Voreinstellung: nach fünf passenden Fehlern eine Pause von 30 Sekunden. Ausweichziele müssen eingerichtet sein.</p>
 <p class="nr-limit">Grenze: Keine Verfügbarkeitsgarantie. Anmelde- und Konfigurationsfehler lösen keinen automatischen Ersatzweg aus.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr063ProviderResilience.rst">Circuit Breaker und Fallback</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/ext_conf_template.txt">Voreinstellungen</NrLink></div><div class="nr-jump-links"><NrJump :page="23" back>Zur Betriebsübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr063ProviderResilience.rst">Circuit Breaker und Fallback</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/ext_conf_template.txt">Voreinstellungen</NrLink></div><div class="nr-jump-links"><NrJump :page="23" back>Zur Betriebsübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
 
 
 ---
@@ -1373,7 +1373,7 @@ title: "Wie werden Zugangsdaten geschützt?"
 <div class="nr-columns nr-columns-3"><section><h2>Im Vault ablegen</h2><p>Eingerichtete API-Zugänge verweisen auf ein Geheimnis in nr-vault. In der Konfiguration steht dessen Kennung.</p></section><section><h2>Beim Aufruf einsetzen</h2><p>Der sichere HTTP-Client setzt den Zugang für den Dienstaufruf ein. Der Schlüssel gehört nicht in die Modellanweisung.</p></section><section><h2>Text maskieren</h2><p>nr-llm ersetzt erkennbare Geheimnismuster in Prompt, Antwort und Thinking. Diese Maskierung ist verpflichtend.</p></section></div>
 <p class="nr-flow-note">Beispiel: Den API-Schlüssel als Vault-Referenz hinterlegen, statt ihn in den Systemprompt zu kopieren.</p>
 <p class="nr-limit">Grenze: Nur bekannte Muster werden erkannt. Toolargumente und Embeddings sind ausgenommen; personenbezogene Inhalte werden nicht allgemein erkannt.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr030SpecializedServicesVaultMigration.rst">Zugänge über nr-vault</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr089GuardrailBoundaryCompleteness.rst">Maskierung und Grenzen</NrLink></div><div class="nr-jump-links"><NrJump :page="25" back>Zur Datenübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr030SpecializedServicesVaultMigration.rst">Zugänge über nr-vault</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr089GuardrailBoundaryCompleteness.rst">Maskierung und Grenzen</NrLink></div><div class="nr-jump-links"><NrJump :page="25" back>Zur Datenübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
 
 
 ---
@@ -1394,7 +1394,7 @@ title: "Wie liest der Agent eine externe Webseite?"
 <div class="nr-columns nr-columns-3"><section><h2>Bewusst aktivieren</h2><p>Das Web-Werkzeug ist zunächst ausgeschaltet. Nach Aktivierung verlangt ein Aufruf standardmäßig menschliche Zustimmung.</p></section><section><h2>Adresse prüfen</h2><p>Startadresse und jede Weiterleitung durchlaufen die Adressprüfung. Private Zieladressen werden auch mit Hostfreigabe abgewiesen.</p></section><section><h2>Text begrenzen</h2><p>Das Werkzeug liefert begrenzten Text und kennzeichnet ihn als nicht vertrauenswürdiges Material. Es führt kein Webseiten-JavaScript aus.</p></section></div>
 <p class="nr-flow-note">Beispiel: Eine öffentliche Produktseite lesen; deren Weiterleitung auf eine private Netzwerkadresse wird abgewiesen.</p>
 <p class="nr-limit">Grenze: Auch URL-Parameter können Daten übertragen. Öffentlich erreichbare interne Dienste brauchen zusätzliche Sperrregeln; der Schutz gilt für dieses Werkzeug.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr202APublicWebPageThroughAnAddressGuard.rst">Web-Werkzeug und Adressprüfung</NrLink></div><div class="nr-jump-links"><NrJump :page="25" back>Zur Datenübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr202APublicWebPageThroughAnAddressGuard.rst">Web-Werkzeug und Adressprüfung</NrLink></div><div class="nr-jump-links"><NrJump :page="25" back>Zur Datenübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
 
 
 ---
@@ -1415,7 +1415,7 @@ title: "Woran ist eine Schreibfreigabe gebunden?"
 <div class="nr-columns nr-columns-3"><section><h2>Andere Person</h2><p>Bei aktivierter Vieraugenregel darf der auslösende Backend-Nutzer nicht selbst freigeben. Das gilt auch für Administratoren.</p></section><section><h2>Geprüfter Stand</h2><p>Die Freigabe muss zu den anstehenden Aufrufen passen. Eine inzwischen geänderte Vorschau verlangt eine neue Entscheidung.</p></section><section><h2>Gespeicherter Nachweis</h2><p>Vor einem Schreibschritt muss das Freigabeereignis gespeichert sein. Misslingt das, wird der freigegebene Schritt nicht ausgeführt.</p></section></div>
 <p class="nr-flow-note">Beispiel: Ein angezeigter Ausgangswert ändert sich während der Freigabe. Der Agent wartet mit einer neuen Vorschau erneut.</p>
 <p class="nr-limit">Grenze: Vieraugen gilt für Backend-Nutzer. Die Zustandsbindung braucht eine erfolgreiche Werkzeugvorschau; Freigabe ersetzt keine fachliche Prüfung.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr172FourEyesApprovalPerConfiguration.rst">Vieraugenregel</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr184ApprovalBindsToTheStateItShowed.rst">Vorschaubindung</NrLink><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr132ApprovalAuditAndTurnBinding.rst">Aufruf und Audit</NrLink></div><div class="nr-jump-links"><NrJump :page="28" back>Zur Kontrollübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr172FourEyesApprovalPerConfiguration.rst">Vieraugenregel</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr184ApprovalBindsToTheStateItShowed.rst">Vorschaubindung</NrLink><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr132ApprovalAuditAndTurnBinding.rst">Aufruf und Audit</NrLink></div><div class="nr-jump-links"><NrJump :page="28" back>Zur Kontrollübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
 
 
 ---
@@ -1436,4 +1436,4 @@ title: "Wie ergänzt das Projekt eigene Werkzeugregeln?"
 <ol class="nr-flow" style="--steps:3"><li><span class="nr-flow-number">01</span><h2>Regel entwickeln</h2><p>Die Anwendung implementiert eine eigene fachliche Bedingung über die Schnittstelle für Werkzeugregeln.</p></li><li><span class="nr-flow-number">02</span><h2>Vor Ausführung prüfen</h2><p>Die Regel bewertet endgültige Argumente, handelnden Nutzer und Ziel. Auch nach menschlicher Freigabe wird erneut geprüft.</p></li><li><span class="nr-flow-number">03</span><h2>Entscheidung anwenden</h2><p>Eine ablehnende Regel verhindert den Aufruf. Fehler in einer Regel führen ebenfalls zur Ablehnung.</p></li></ol>
 <p class="nr-flow-note">Projektbeispiel: Diese Automatisierung darf nur Datensätze im freigegebenen Seitenbereich ändern.</p>
 <p class="nr-limit">Grenze: Ohne eigene Regel entsteht keine zusätzliche Fachprüfung. Benötigte, aber fehlende Zielangaben muss die Regel ausdrücklich ablehnen.</p>
-<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/ToolInvocationPolicy.rst">Eigene Werkzeugregeln</NrLink></div><div class="nr-jump-links"><NrJump :page="28" back>Zur Kontrollübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>
+<div class="nr-controls"><div class="nr-action-links"><NrLink href="https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/ToolInvocationPolicy.rst">Eigene Werkzeugregeln</NrLink></div><div class="nr-jump-links"><NrJump :page="28" back>Zur Kontrollübersicht</NrJump><NrJump :page="38">Themenübersicht</NrJump></div></div>

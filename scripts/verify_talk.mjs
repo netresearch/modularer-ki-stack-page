@@ -442,7 +442,7 @@ try {
   // duplicate NrLink's classification algorithm or depend on its label wording.
   for (const [href, kind] of [
     ['https://typo3-demo.netresearch.de/extensions/ai-search', 'Demo'],
-    ['https://github.com/netresearch/t3x-nr-llm', 'GitHub'],
+    ['https://github.com/lufox-digital/t3x-nr-llm', 'GitHub'],
     ['https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture', 'Doku'],
     ['https://symfony.com/doc/current/ai/components/platform.html', 'Doku'],
     ['https://docs.typo3.org/p/nitsan/ns-t3af/main/en-us/Index.html', 'Doku'],

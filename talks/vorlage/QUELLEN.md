@@ -1,8 +1,8 @@
 # Quellenstand und Reichweite der Aussagen
 
 Geprüft am **6. November 2026**. Die technischen nr-llm-Aussagen der aktiven
-Vorlage beziehen sich auf [v0.43.19](https://github.com/netresearch/t3x-nr-llm/releases/tag/v0.43.19),
-Commit [`5b6fca6de8d9593638486c0baca9424934bdc231`](https://github.com/netresearch/t3x-nr-llm/tree/5b6fca6de8d9593638486c0baca9424934bdc231).
+Vorlage beziehen sich auf [v0.43.19](https://github.com/lufox-digital/t3x-nr-llm/releases/tag/v0.43.19),
+Commit [`5b6fca6de8d9593638486c0baca9424934bdc231`](https://github.com/lufox-digital/t3x-nr-llm/tree/5b6fca6de8d9593638486c0baca9424934bdc231).
 Das war das bei dieser Prüfung zuletzt veröffentlichte Release. Die Angabe ist
 ein datierter Prüfstand und wird nicht automatisch mit jedem Release geändert.
 
@@ -16,31 +16,31 @@ Voraussetzungen bleiben unterschiedlich: verpflichtende Schlüsselmaskierung,
 konfigurierte Rechte und Budgets, optionale Vieraugenfreigabe und ausdrücklich
 einzubindende fachliche Prüfungen.
 
-- **Daten und Vorgaben:** [Schlüsselmaskierung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Guardrail/SecretRedactionInputGuardrail.php),
-  [Maskierung in Antwort und Thinking](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Guardrail/SecretRedactionGuardrail.php),
-  [Vault-Referenzen](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/ext_conf_template.txt),
-  [Web-Werkzeug mit Adressprüfung und Zustimmung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr202APublicWebPageThroughAnAddressGuard.rst),
-  [Protokollumfang und Löschlauf](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/DataRetention.rst).
+- **Daten und Vorgaben:** [Schlüsselmaskierung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Guardrail/SecretRedactionInputGuardrail.php),
+  [Maskierung in Antwort und Thinking](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Guardrail/SecretRedactionGuardrail.php),
+  [Vault-Referenzen](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/ext_conf_template.txt),
+  [Web-Werkzeug mit Adressprüfung und Zustimmung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr202APublicWebPageThroughAnAddressGuard.rst),
+  [Protokollumfang und Löschlauf](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/DataRetention.rst).
   nr-vault besitzt Geheimnisspeicherung, Zugriffsrechte und den verwendeten
   sicheren HTTP-Client; nr-llm bindet diesen Baustein ein. Die Maskierung erkennt
   bekannte Muster, nicht beliebige sensible Inhalte; Toolargumente und Embeddings
   sind ausgenommen. Die Web-Regeln betreffen das entsprechende Werkzeug, nicht
   sämtliche HTTP-Aufrufe einer Anwendung. Chatverläufe und verschlüsselte
   Hintergrundantworten haben dokumentierte Aufbewahrungsausnahmen.
-- **Aufwand und Betrieb:** [Circuit Breaker und Konfiguration](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/ext_conf_template.txt),
-  [Provider-Fallbacks](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr063ProviderResilience.rst).
+- **Aufwand und Betrieb:** [Circuit Breaker und Konfiguration](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/ext_conf_template.txt),
+  [Provider-Fallbacks](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr063ProviderResilience.rst).
   Ein Fallback wird nur bei geeigneten Fehlern versucht. Vorab geprüfte Budgets
   garantieren bei parallelen Aufrufen keine harte Kostengrenze.
-- **Qualität:** [Begriffslisten mit Geltungsbereich und Ausnahmen](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/TermLists.rst),
-  [DecisionService](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/DecisionService.rst),
-  [Qualitätsevaluation](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Developer/QualityEvaluation.rst).
+- **Qualität:** [Begriffslisten mit Geltungsbereich und Ausnahmen](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/TermLists.rst),
+  [DecisionService](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/DecisionService.rst),
+  [Qualitätsevaluation](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Developer/QualityEvaluation.rst).
   Begriffslisten erkennen keine Umschreibungen. Bewertungen brauchen eine
   ausdrückliche Einbindung und passende Kriterien. Die fachliche Freigabe bleibt
   Aufgabe der Anwendung und ihrer Nutzer.
-- **Kontrolle und Verantwortung:** [optionale Vieraugenregel](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr172FourEyesApprovalPerConfiguration.rst),
-  [Bindung an den Werkzeugschritt und gespeichertes Audit](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr132ApprovalAuditAndTurnBinding.rst),
-  [Bindung an die angezeigte Vorschau](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr184ApprovalBindsToTheStateItShowed.rst),
-  [anwendungsspezifische Regeln vor Werkzeugaufrufen](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/ToolInvocationPolicy.rst).
+- **Kontrolle und Verantwortung:** [optionale Vieraugenregel](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr172FourEyesApprovalPerConfiguration.rst),
+  [Bindung an den Werkzeugschritt und gespeichertes Audit](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr132ApprovalAuditAndTurnBinding.rst),
+  [Bindung an die angezeigte Vorschau](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr184ApprovalBindsToTheStateItShowed.rst),
+  [anwendungsspezifische Regeln vor Werkzeugaufrufen](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/ToolInvocationPolicy.rst).
   Die Zustandsbindung setzt eine erfolgreiche Werkzeugvorschau voraus;
   fachliche Regeln muss die Anwendung implementieren.
 
@@ -57,19 +57,19 @@ behandelt ausgewählte Inhalte und erlaubte Informationszugriffe. MCP wird hier
 ausdrücklich für lesende Abfragen eingesetzt; schreibende Aktionen gehören zum
 späteren Themenblock über Kontrolle und Verantwortung.
 
-- **Konfigurationen:** [Gemeinsame Vorgaben](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Configurations.rst)
+- **Konfigurationen:** [Gemeinsame Vorgaben](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Configurations.rst)
   verbinden Modellwahl, System-Prompt und Generierungsparameter. Anwendungen
   können dieselbe benannte Konfiguration verwenden.
-- **Tasks:** [Wiederverwendbare Einzelaufrufe](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Tasks.rst)
+- **Tasks:** [Wiederverwendbare Einzelaufrufe](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Tasks.rst)
   verbinden eine Konfiguration mit einer Prompt-Vorlage und ihrer Eingabe.
   Das sind keine mehrstufigen Agentenläufe.
 
-- **Prompt-Snippets:** [Wiederverwendbare Prompttexte](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/PromptSnippets.rst)
+- **Prompt-Snippets:** [Wiederverwendbare Prompttexte](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/PromptSnippets.rst)
   werden beispielsweise über Tags in Konfigurationen eingebunden. Ein eigener
   System-Prompt des Aufrufers ersetzt grundsätzlich den Konfigurations-Prompt
   samt Snippets; die dokumentierte Ausnahme braucht ausdrücklich markierte
   Snippets und eine dafür freigeschaltete Konfiguration.
-- **Skills:** [Aufgabenbezogene Skilltexte und Freigaben](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Skills.rst)
+- **Skills:** [Aufgabenbezogene Skilltexte und Freigaben](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/Skills.rst)
   können an Aufgaben oder Konfigurationen hängen. Aktivierung und Freigabe als
   System-Anweisung sind unterschiedliche Schritte. Nur freigegebene, dafür
   zugeordnete Skills können in Agentenläufen bei Bedarf geladen werden;
@@ -77,11 +77,11 @@ späteren Themenblock über Kontrolle und Verantwortung.
   Begleitdateien werden nicht ausgeführt oder automatisch nachgeladen.
 - **Ausgewählte Inhalte und Wissenssuche:** Die Anwendung stellt ihre Eingabe
   zusammen. Das vorhandene Werkzeug
-  [site_rag_query](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/Builtin/SiteRagQueryTool.php)
+  [site_rag_query](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/Builtin/SiteRagQueryTool.php)
   liefert Quellenauszüge aus öffentlichen Website-Inhalten über vorhandene
   Suchindizes oder einen Datenbank-Fallback. Das ist kein automatischer Zugriff
   auf sämtliche TYPO3-Daten und keine eigenständige Pflege eines Wissensindex.
-- **MCP-Werkzeuge:** [Externe Server anbinden und Werkzeuge importieren](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/McpServers.rst)
+- **MCP-Werkzeuge:** [Externe Server anbinden und Werkzeuge importieren](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/McpServers.rst)
   erfordert Einrichtung, Katalogimport und die Freischaltung einzelner
   Werkzeuge. Importierte Werkzeuge starten deaktiviert. Die Folie nennt das
   Abfragen als Beispiel; MCP ist weder selbst eine Wissensquelle noch eine
@@ -125,12 +125,12 @@ Einbindungen derselben Bewertungsgrundlage.
 
 Quellen zum geprüften Stand:
 
-- [Öffentliche CompletionService-API und strukturierte Ausgabe](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/CompletionService.rst)
-- [Lokaler Schema-Validator](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Schema/JsonSchemaValidator.php)
-- [DecisionService: Auftrag, Entwurf, Belege und Prüfprofil](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/DecisionService.rst)
-- [Qualitätsevaluation und ihre gesonderte Ausführung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Developer/QualityEvaluation.rst)
-- [DecisionGrader als Nutzer des Bewertungsdienstes](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Evaluation/Grader/DecisionGrader.php)
-- [Versionsgeschichte einschließlich v0.39.0](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/CHANGELOG.md)
+- [Öffentliche CompletionService-API und strukturierte Ausgabe](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/CompletionService.rst)
+- [Lokaler Schema-Validator](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Schema/JsonSchemaValidator.php)
+- [DecisionService: Auftrag, Entwurf, Belege und Prüfprofil](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/DecisionService.rst)
+- [Qualitätsevaluation und ihre gesonderte Ausführung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Developer/QualityEvaluation.rst)
+- [DecisionGrader als Nutzer des Bewertungsdienstes](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Evaluation/Grader/DecisionGrader.php)
+- [Versionsgeschichte einschließlich v0.39.0](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/CHANGELOG.md)
 
 ## AI Search und Repurpose
 
@@ -140,12 +140,12 @@ Daraus lässt sich weder eine bestätigte DecisionService-Anbindung noch die
 Aussage ableiten, nur AI Search verwende eine inhaltliche Prüfung.
 
 Die Repurpose-Aussage bezieht sich gesondert auf
-[v0.14.0, Commit `09bc94e4deae0870b76671647b15cddf94998fb5`](https://github.com/netresearch/t3x-nr-repurpose/tree/09bc94e4deae0870b76671647b15cddf94998fb5).
+[v0.14.0, Commit `09bc94e4deae0870b76671647b15cddf94998fb5`](https://github.com/lufox-digital/t3x-nr-repurpose/tree/09bc94e4deae0870b76671647b15cddf94998fb5).
 In den geprüften Erzeugungspfaden sind Schema-Prüfung, Prompt-Vorgaben und
 redaktionelle Freigabe vorhanden; ein zusätzlicher semantischer Quellenabgleich
 ist dort nicht eingebunden.
 
-Die Erweiterung ist inzwischen in **[PR 205](https://github.com/netresearch/t3x-nr-repurpose/pull/205)
+Die Erweiterung ist inzwischen in **[PR 205](https://github.com/lufox-digital/t3x-nr-repurpose/pull/205)
 implementiert**, aber noch nicht zusammengeführt und nicht veröffentlicht.
 Bei aktivierter Quellenprüfung gleicht sie zuerst das gemeinsame Briefing mit
 dem Originalmaterial ab, danach jeden fertigen Formattext erneut mit dem Original.
@@ -155,9 +155,9 @@ Zustände. Eine ausgefallene oder nicht durchgeführte Prüfung ist kein bestand
 Ergebnis. Die Voreinstellung bleibt ausgeschaltet. Die Aussage über die fehlende
 Einbindung in Release 0.14.0 bleibt davon unberührt.
 
-- [Repurpose: Analyse des Ausgangsmaterials](https://github.com/netresearch/t3x-nr-repurpose/blob/09bc94e4deae0870b76671647b15cddf94998fb5/Classes/Understanding/DocumentAnalyzer.php)
-- [Repurpose: gemeinsamer Textgenerator](https://github.com/netresearch/t3x-nr-repurpose/blob/09bc94e4deae0870b76671647b15cddf94998fb5/Classes/Generator/AbstractTextGenerator.php)
-- [Repurpose: redaktionelle Freigabe](https://github.com/netresearch/t3x-nr-repurpose/blob/09bc94e4deae0870b76671647b15cddf94998fb5/Classes/Review/ArtifactReviewService.php)
+- [Repurpose: Analyse des Ausgangsmaterials](https://github.com/lufox-digital/t3x-nr-repurpose/blob/09bc94e4deae0870b76671647b15cddf94998fb5/Classes/Understanding/DocumentAnalyzer.php)
+- [Repurpose: gemeinsamer Textgenerator](https://github.com/lufox-digital/t3x-nr-repurpose/blob/09bc94e4deae0870b76671647b15cddf94998fb5/Classes/Generator/AbstractTextGenerator.php)
+- [Repurpose: redaktionelle Freigabe](https://github.com/lufox-digital/t3x-nr-repurpose/blob/09bc94e4deae0870b76671647b15cddf94998fb5/Classes/Review/ArtifactReviewService.php)
 
 ## Datenklassen, Provider-Zonen und Werkzeugzugriff
 
@@ -193,15 +193,15 @@ Manche Pfade können für Prüfung und Versand getrennt auflösen. Pfade mit
 übergebener `ModelResolution`, darunter der DecisionService, binden beides an
 dieselbe Auflösung. Eine pauschale Zusage für alle Aufrufpfade wäre daher zu weit.
 
-- [Klassifizierung des eingebundenen Prompt-Kontexts](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Context/InputContextClassifier.php)
-- [Versandprüfung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Context/InputContextTrustGate.php)
-- [Provider-Zonen und feste Zuordnung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Domain/Enum/TrustZone.php)
-- [Werkzeuggruppen und Datenklassen](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolDataClassResolver.php)
-- [Prüfung der Werkzeugberechtigung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolCallPolicy.php)
-- [Klassifizierung beim MCP-Import](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/Mcp/McpToolProvider.php)
-- [Aktuelle Aufrufpfade und übergebene Modellauflösung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/LlmServiceManager.php)
-- [Tests für getrennte und gemeinsam verwendete Modellauflösung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Tests/Unit/Service/Context/InputContextTrustGateEntryPointTest.php)
-- [Architekturentscheidung zum weiterhin vorhandenen Pfad mit getrennter Modellwahl](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr149CriteriaModeZoneFromTheResolvedModel.rst)
+- [Klassifizierung des eingebundenen Prompt-Kontexts](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Context/InputContextClassifier.php)
+- [Versandprüfung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Context/InputContextTrustGate.php)
+- [Provider-Zonen und feste Zuordnung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Domain/Enum/TrustZone.php)
+- [Werkzeuggruppen und Datenklassen](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolDataClassResolver.php)
+- [Prüfung der Werkzeugberechtigung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/ToolCallPolicy.php)
+- [Klassifizierung beim MCP-Import](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Tool/Mcp/McpToolProvider.php)
+- [Aktuelle Aufrufpfade und übergebene Modellauflösung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/LlmServiceManager.php)
+- [Tests für getrennte und gemeinsam verwendete Modellauflösung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Tests/Unit/Service/Context/InputContextTrustGateEntryPointTest.php)
+- [Architekturentscheidung zum weiterhin vorhandenen Pfad mit getrennter Modellwahl](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr149CriteriaModeZoneFromTheResolvedModel.rst)
 
 ## Was die Nachweise nicht belegen
 
@@ -220,11 +220,11 @@ dass die dargestellte Instanz dieses Release verwendet.
 
 ## Warum vorher v0.35.0 zugrunde lag
 
-Der [erste TUGLE-Commit vom 3. November](https://github.com/netresearch/modularer-ki-stack-page/commit/4a1655f120d6dfe80e15d34281282cc78296bad3)
+Der [erste TUGLE-Commit vom 3. November](https://github.com/lufox-digital/modularer-ki-stack-page/commit/4a1655f120d6dfe80e15d34281282cc78296bad3)
 legte v0.35.0 als Demo-Quellstand fest. Beim
-[Trennen von Archiv, Vorlage und MTUG am 4. November](https://github.com/netresearch/modularer-ki-stack-page/commit/9929b2a88039fe2ce73ac2e84baeca777b762fb9)
+[Trennen von Archiv, Vorlage und MTUG am 4. November](https://github.com/lufox-digital/modularer-ki-stack-page/commit/9929b2a88039fe2ce73ac2e84baeca777b762fb9)
 übernahm die aktive Vorlage diese Referenz. Die
-[Überarbeitung am 5. November](https://github.com/netresearch/modularer-ki-stack-page/commit/46973b0603372e4bc50a26e0d1a5ae7eb1ab27de)
+[Überarbeitung am 5. November](https://github.com/lufox-digital/modularer-ki-stack-page/commit/46973b0603372e4bc50a26e0d1a5ae7eb1ab27de)
 ergänzte ein neues Schema-Beispiel und die Erklärung zur Versandprüfung, ohne
 die Quellenbasis zu aktualisieren.
 
@@ -260,37 +260,37 @@ im oben genannten Quellstand geprüft.
 
 ### 60: Begriffslisten
 
-Quelle: [TermLists.rst](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/TermLists.rst).
+Quelle: [TermLists.rst](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Administration/TermLists.rst).
 
 Die zugeordnete Konfiguration bestimmt die Geltung; Fallback ändert diese ursprüngliche Zuordnung nicht. Ein Verstoß blockiert Ausgabe, Cache und betroffenen Werkzeugaufruf. „Rabatt*“ ist das dokumentierte Beispiel für das Sternsuffix. Synonyme, Schreibfehler und Umschreibungen werden nicht erkannt. Pflichtwörter gelten u. a. nicht für Antworten unter 30 Wörtern, JSON oder Agentenläufe. Agentenläufe prüfen Sperrbegriffe in Schreibargumenten; der Chattext bleibt frei. Ein importiertes MCP-Werkzeug zählt in diesem Mechanismus als schreibend, auch wenn es eine Suche anbietet. Optionaler Site-/Sprachbezug hat weitere dokumentierte Metadatenregeln. Bei noch fehlender Datenbanktabelle wird die Prüfung mit Warnung übergangen; andere Prüfungsfehler blockieren. Diese seltenen Betriebsausnahmen sind nicht als universelle Garantie auf der Folie verallgemeinert.
 
 ### 61: Circuit Breaker und Fallback
 
-Quellen: [ADR-063](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr063ProviderResilience.rst), [Voreinstellungen](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/ext_conf_template.txt), [gemeinsamer FailureClassifier](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Provider/Middleware/FailureClassifier.php), [FallbackMiddleware](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Provider/Middleware/FallbackMiddleware.php).
+Quellen: [ADR-063](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr063ProviderResilience.rst), [Voreinstellungen](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/ext_conf_template.txt), [gemeinsamer FailureClassifier](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Provider/Middleware/FailureClassifier.php), [FallbackMiddleware](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Provider/Middleware/FallbackMiddleware.php).
 
 `circuitBreaker.enabled=1`, Fehlergrenze 5, Pause 30 Sekunden. Verbindungsfehler, 429 und 5xx sind relevante Ausfallklassen; ein offener Circuit Breaker ist für Fallback geeignet. Anmelde- und Konfigurationsfehler rechtfertigen keinen Fallback. Der Breaker sitzt innerhalb der Fallback-Schleife. Die Probe nach der Pause ist cachebasiert, Fehlerzählung und Probezugang sind nicht atomar: parallele Fehler können den Zeitpunkt verschieben und mehrere Proben zulassen. Die Folie nennt daher Voreinstellungen und keine harte Verfügbarkeits- oder Zählgarantie. Die gesundheitsabhängige Umsortierung von Fallbacks ist gesondert optional und standardmäßig aus; sie wird nicht als automatische Voreinstellung behauptet.
 
 ### 62: Geheimnismaskierung und nr-vault
 
-Quellen: [Vault-Einbindung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr030SpecializedServicesVaultMigration.rst), [SecretRedactionInputGuardrail](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Guardrail/SecretRedactionInputGuardrail.php), [SecretRedactionGuardrail](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Guardrail/SecretRedactionGuardrail.php), [Grenzen der Maskierung](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr089GuardrailBoundaryCompleteness.rst), [Musterkatalog und Fehlerverhalten](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr123OneSecretShapeCatalogue.rst).
+Quellen: [Vault-Einbindung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr030SpecializedServicesVaultMigration.rst), [SecretRedactionInputGuardrail](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Guardrail/SecretRedactionInputGuardrail.php), [SecretRedactionGuardrail](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Classes/Service/Guardrail/SecretRedactionGuardrail.php), [Grenzen der Maskierung](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr089GuardrailBoundaryCompleteness.rst), [Musterkatalog und Fehlerverhalten](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr123OneSecretShapeCatalogue.rst).
 
 Zugänge werden über Vault-Kennungen konfiguriert und für HTTP-Aufrufe eingebunden. Ein- und ausgehende Geheimnismaskierung erklären sich als verpflichtend; die Ausgabeseite erfasst Antwort und Thinking, ausdrücklich nicht Toolargumente. Embeddings sind ebenfalls ausgenommen. Die Maskierung erkennt Muster, keine beliebigen vertraulichen oder personenbezogenen Inhalte. Der Musterkatalog beschreibt die Textmaskierung als Best Effort und bei Regexfehlern als offen; die Folie behauptet keine lückenlose Verhinderung von Geheimnisabfluss. Vault-Speicherung und Textmaskierung sind verschiedene Schutzmechanismen.
 
 ### 63: Externe Webseiten
 
-Quelle: [ADR-202](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr202APublicWebPageThroughAnAddressGuard.rst).
+Quelle: [ADR-202](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr202APublicWebPageThroughAnAddressGuard.rst).
 
 `fetch_external_url` ist standardmäßig deaktiviert. Nach Aktivierung fordert jeder Aufruf grundsätzlich Zustimmung; nur eine ausdrücklich konfigurierte Ausnahme mit nicht leerer Allowlist hebt sie auf. Start-URL und jeder Redirect durchlaufen die Adressprüfung, eine Host-Allowlist hebt die Privatrangensperre nicht auf. Die normalen Verbindungen werden an geprüfte Adressen gebunden; die explizite Proxy-Ausnahme hat einen anderen Vertrauensbereich. Rückgabe: begrenzter Text, als nicht vertrauenswürdig gekennzeichnet; keine JavaScript-Ausführung, keine Formulare oder übertragenen Zugangsdaten. Eine zugelassene URL kann über Query-Parameter Informationen nach außen tragen. Öffentlich adressierte interne Dienste bleiben Betreiberaufgabe und brauchen gezielte Listenregeln. Die Folie verspricht keine allgemeine Absicherung beliebiger HTTP-Aufrufe und keinen vollständigen Prompt-Injection-Schutz.
 
 ### 64: Vieraugenregel, Aufruf-/Vorschaubindung, Audit
 
-Quellen: [ADR-172](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr172FourEyesApprovalPerConfiguration.rst), [ADR-184](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr184ApprovalBindsToTheStateItShowed.rst), [ADR-132](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr132ApprovalAuditAndTurnBinding.rst).
+Quellen: [ADR-172](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr172FourEyesApprovalPerConfiguration.rst), [ADR-184](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr184ApprovalBindsToTheStateItShowed.rst), [ADR-132](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Adr/Adr132ApprovalAuditAndTurnBinding.rst).
 
 Vieraugenregel pro Konfiguration, standardmäßig aus. Bei Aktivierung darf der auslösende Backend-Nutzer nicht selbst zustimmen, auch nicht als Administrator; Selbstablehnung bleibt möglich. Service Accounts sind nicht mit erfasst. Die Aufrufbindung gilt für den ganzen anstehenden Turn. Eine erfolgreich angezeigte Vorschau wird vor Ausführung erneut gebildet und verglichen; Änderung führt zu erneuter Freigabe mit aktueller Vorschau. Keine Bindung an eine fehlende oder bei Suspend fehlgeschlagene Vorschau, kein allgemeines optimistisches Sperren aller TYPO3-Daten. Vor schreibenden Turns muss das APPROVAL-Ereignis gespeichert werden; lesende Turns und Ablehnungen haben andere Audit-Ausfallregeln. Die Folie beschränkt ihre Zusage entsprechend auf Schreibfreigaben.
 
 ### 65: Anwendungsspezifische Werkzeugregeln
 
-Quelle: [ToolInvocationPolicy.rst](https://github.com/netresearch/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/ToolInvocationPolicy.rst).
+Quelle: [ToolInvocationPolicy.rst](https://github.com/lufox-digital/t3x-nr-llm/blob/5b6fca6de8d9593638486c0baca9424934bdc231/Documentation/Api/ToolInvocationPolicy.rst).
 
 Die Anwendung implementiert `ToolInvocationRuleInterface`; ohne Implementierung keine zusätzliche fachliche Beschränkung. Grundberechtigung wird zuerst geprüft. Die eigenen Regeln erhalten endgültige Argumente, Konfiguration, handelnde Person und Laufkontext; Zielangaben erfordern bei Bedarf einen Resolver. Auch nach menschlicher Freigabe greift die Regel unmittelbar vor Ausführung. Erste Ablehnung stoppt, eine Regel-Exception ebenfalls. Ein fehlendes Ziel wird nicht pauschal automatisch abgelehnt: Die darauf angewiesene eigene Regel muss dies tun. Wer vollständige Historie benötigt, muss dies deklarieren; unvollständig nachgewiesene Historie führt dann zur Ablehnung. Das Beispiel mit einem erlaubten Seitenbereich ist ausdrücklich eine mögliche Projektregel, keine fertige Standardfunktion.
 
@@ -299,7 +299,7 @@ Die Anwendung implementiert `ToolInvocationRuleInterface`; ohne Implementierung 
 
 Die neue Folie 9 bündelt eingerichtete Möglichkeiten; sie behauptet keinen
 frischen erfolgreichen Modellaufruf für jede Funktion. Grundlage ist der
-[Demo-Stand `54656cc`](https://github.com/netresearch/typo3-demo/tree/54656cc6a107af0f801c5cc1f51df300f9fc5eb4),
+[Demo-Stand `54656cc`](https://github.com/lufox-digital/typo3-demo/tree/54656cc6a107af0f801c5cc1f51df300f9fc5eb4),
 dessen Update-Deployment am 7. November 2026 erfolgreich abgeschlossen wurde.
 
 - **Fehleranalyse:** Die [Agent-Demo](https://typo3-demo.netresearch.de/extensions/ai-agent)
@@ -309,13 +309,13 @@ dessen Update-Deployment am 7. November 2026 erfolgreich abgeschlossen wurde.
 - **Systemrecherche:** Der vorhandene Screenshot
   `20-agent-02-lesen-c-aktivitaet.png` zeigt die tatsächlich ausgeführte Suche
   nach den drei neuesten News-Beiträgen samt Werkzeugverlauf.
-- **Externe Systeme:** Die [DeepWiki-Konfiguration](https://github.com/netresearch/typo3-demo/blob/54656cc6a107af0f801c5cc1f51df300f9fc5eb4/data/seed-extensions.sql#L7933)
+- **Externe Systeme:** Die [DeepWiki-Konfiguration](https://github.com/lufox-digital/typo3-demo/blob/54656cc6a107af0f801c5cc1f51df300f9fc5eb4/data/seed-extensions.sql#L7933)
   enthält den externen MCP-Server und dokumentiert den Import von
   `read_wiki_structure` und `read_wiki_contents`. Der damalige Import übersprang
   `ask_question`; diese Funktion wird nicht zugesagt. Ein neuer erfolgreicher
   Remote-Aufruf wurde für die Folie nicht durchgeführt.
-- **Bilder, Alttexte und Übersetzung:** Die [Demo-Dokumentation](https://github.com/netresearch/typo3-demo/blob/54656cc6a107af0f801c5cc1f51df300f9fc5eb4/README.md)
-  und die [Startkonfiguration](https://github.com/netresearch/typo3-demo/blob/54656cc6a107af0f801c5cc1f51df300f9fc5eb4/docker/web/entrypoint.sh)
+- **Bilder, Alttexte und Übersetzung:** Die [Demo-Dokumentation](https://github.com/lufox-digital/typo3-demo/blob/54656cc6a107af0f801c5cc1f51df300f9fc5eb4/README.md)
+  und die [Startkonfiguration](https://github.com/lufox-digital/typo3-demo/blob/54656cc6a107af0f801c5cc1f51df300f9fc5eb4/docker/web/entrypoint.sh)
   belegen Cowriter-Bilderzeugung, Alttexte mit `ai_filemetadata` auf Englisch
   und Deutsch sowie Datensatzübersetzung mit `autotranslate` über nr-llm.
   `ai_filemetadata` nutzt seine eigene Anbindung; die Folie behauptet keine

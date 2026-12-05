@@ -26,7 +26,7 @@ exportFilename: KI-in-TYPO3
 """
 COVER = """
 <div class="nr-kicker">Anwendungen · Fragen · gemeinsame Grundlagen</div>
-<div class="nr-author">Sebastian Mendel · Netresearch</div>
+<div class="nr-author">Sebastian Mendel · Lufox</div>
 """
 
 
@@ -109,7 +109,7 @@ class PrepareTalkTests(unittest.TestCase):
         actual = (self.target / 'slides.md').read_text(encoding='utf-8')
         self.assertIn('MTUG · TYPO3 User Group München · 9. November 2026.', actual)
         self.assertIn('MTUG · 9. November 2026</div>', actual)
-        self.assertIn('Netresearch<br>9. November 2026</div>', actual)
+        self.assertIn('Lufox<br>9. November 2026</div>', actual)
         self.assertIn('download: ./MTUG-KI-in-TYPO3.pdf', actual)
         self.assertIn('exportFilename: MTUG-KI-in-TYPO3', actual)
         self.assertEqual(actual.split('title: Gemeinsame Inhalte', 1)[1], SLIDES.split('title: Gemeinsame Inhalte', 1)[1])
